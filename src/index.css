@@ -1,0 +1,344 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* Brand & Atmospheric Palette */
+  --color-sky-aqua: #7CC8E8;
+  --color-mist-aqua: #9BD9E6;
+  --color-mint-glow: #8FE0C8;
+  --color-ice-canvas: #F4FAFD;
+  --color-cta-ink: #12202B;
+  --color-success: #0A6B58;
+  --color-warning: #875212;
+
+  /* Light Mode Semantic Tokens */
+  --color-light-primary: #006783;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #7CC8E8;
+  --color-light-on-primary-container: #00546B;
+  --color-light-secondary: #0A6B58;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #9EEFD7;
+  --color-light-on-secondary-container: #146F5C;
+  --color-light-tertiary: #875212;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #F6B069;
+  --color-light-on-tertiary-container: #724100;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+  --color-light-background: #F4FAFD;
+  --color-light-on-background: #161D1F;
+  --color-light-surface: #F4FAFD;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #EEF5F7;
+  --color-light-surface-container: #E9EFF2;
+  --color-light-surface-container-high: #E3E9EC;
+  --color-light-surface-container-highest: #DDE3E6;
+  --color-light-on-surface: #161D1F;
+  --color-light-on-surface-variant: #3F484D;
+  --color-light-outline: #6F787D;
+  --color-light-outline-variant: #BFC8CD;
+
+  /* Dark Mode Semantic Tokens */
+  --color-dark-primary: #A4E3FF;
+  --color-dark-on-primary: #003545;
+  --color-dark-primary-container: #7CC8E8;
+  --color-dark-on-primary-container: #00546B;
+  --color-dark-secondary: #85D6BE;
+  --color-dark-on-secondary: #00382C;
+  --color-dark-secondary-container: #006653;
+  --color-dark-on-secondary-container: #8FE1C8;
+  --color-dark-tertiary: #FFD2A9;
+  --color-dark-on-tertiary: #4A2800;
+  --color-dark-tertiary-container: #F6B069;
+  --color-dark-on-tertiary-container: #724100;
+  --color-dark-error: #FFB4AB;
+  --color-dark-on-error: #690005;
+  --color-dark-error-container: #93000A;
+  --color-dark-on-error-container: #FFDAD6;
+  --color-dark-background: #0E1417;
+  --color-dark-on-background: #DDE3E6;
+  --color-dark-surface: #0E1417;
+  --color-dark-surface-container-lowest: #090F11;
+  --color-dark-surface-container-low: #161D1F;
+  --color-dark-surface-container: #1A2123;
+  --color-dark-surface-container-high: #252B2D;
+  --color-dark-surface-container-highest: #2F3638;
+  --color-dark-on-surface: #DDE3E6;
+  --color-dark-on-surface-variant: #BFC8CD;
+  --color-dark-outline: #899297;
+  --color-dark-outline-variant: #3F484D;
+
+  /* Border Radii */
+  --radius-sm: 8px;
+  --radius-DEFAULT: 14px;
+  --radius-md: 16px;
+  --radius-lg: 20px;
+  --radius-xl: 24px;
+  --radius-2xl: 28px;
+  --radius-full: 9999px;
+
+  /* Spacing Gutters */
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 48px;
+  --spacing-page-margin: 24px;
+
+  /* Typography Families */
+  --font-display: "Newsreader", Georgia, serif;
+  --font-headline: "Newsreader", Georgia, serif;
+  --font-title: "Figtree", system-ui, sans-serif;
+  --font-body: "Figtree", system-ui, sans-serif;
+  --font-label: "Figtree", system-ui, sans-serif;
+
+  /* Typography Scale */
+  --text-display-lg: 56px;
+  --text-display-lg--line-height: 62px;
+  --text-display-lg--letter-spacing: -0.75px;
+  --text-display-lg--font-weight: 400;
+
+  --text-display-lg-mobile: 32px;
+  --text-display-lg-mobile--line-height: 38px;
+  --text-display-lg-mobile--letter-spacing: -0.5px;
+  --text-display-lg-mobile--font-weight: 400;
+
+  --text-headline-lg: 40px;
+  --text-headline-lg--line-height: 46px;
+  --text-headline-lg--letter-spacing: -0.5px;
+  --text-headline-lg--font-weight: 400;
+
+  --text-headline-lg-mobile: 28px;
+  --text-headline-lg-mobile--line-height: 34px;
+  --text-headline-lg-mobile--letter-spacing: -0.25px;
+  --text-headline-lg-mobile--font-weight: 400;
+
+  --text-headline-md: 28px;
+  --text-headline-md--line-height: 34px;
+  --text-headline-md--letter-spacing: -0.25px;
+  --text-headline-md--font-weight: 400;
+
+  --text-title-lg: 22px;
+  --text-title-lg--line-height: 28px;
+  --text-title-lg--letter-spacing: -0.15px;
+  --text-title-lg--font-weight: 500;
+
+  --text-title-md: 18px;
+  --text-title-md--line-height: 24px;
+  --text-title-md--letter-spacing: 0px;
+  --text-title-md--font-weight: 600;
+
+  --text-body-lg: 17px;
+  --text-body-lg--line-height: 26px;
+  --text-body-lg--letter-spacing: 0px;
+  --text-body-lg--font-weight: 400;
+
+  --text-body-md: 15px;
+  --text-body-md--line-height: 23px;
+  --text-body-md--letter-spacing: 0px;
+  --text-body-md--font-weight: 400;
+
+  --text-label-lg: 14px;
+  --text-label-lg--line-height: 20px;
+  --text-label-lg--letter-spacing: 0px;
+  --text-label-lg--font-weight: 600;
+
+  --text-label-sm: 12px;
+  --text-label-sm--line-height: 16px;
+  --text-label-sm--letter-spacing: 0.1px;
+  --text-label-sm--font-weight: 500;
+
+  /* Transition Durations & Timing */
+  --transition-duration-state-change: 180ms;
+  --transition-duration-surface-enter: 300ms;
+  --transition-duration-surface-exit: 220ms;
+  --ease-state-change: cubic-bezier(0.2, 0, 0, 1);
+  --ease-surface-enter: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-surface-exit: cubic-bezier(0.4, 0, 1, 1);
+}
+
+.material-symbols-outlined,
+.material-symbols-rounded,
+.material-symbols-sharp,
+.material-icons {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+/* Airy, Luminous Sky-Blue to Soft Aqua-Mint Canvas (Light) & Antimatter-Inspired Obsidian Glass (Dark) */
+.atmo-bg {
+  background: linear-gradient(155deg, #BFE0EE 0%, #DCEBF5 48%, #F4FAFD 100%);
+  background-attachment: fixed;
+}
+.dark .atmo-bg {
+  background:
+    radial-gradient(ellipse 80% 42% at 50% -8%, rgba(124, 200, 232, 0.16), transparent 62%),
+    radial-gradient(ellipse 55% 38% at 88% 24%, rgba(143, 224, 200, 0.10), transparent 56%),
+    radial-gradient(ellipse 60% 40% at 12% 72%, rgba(0, 103, 131, 0.14), transparent 58%),
+    linear-gradient(180deg, #06070B 0%, #090C13 52%, #06070B 100%);
+  background-attachment: fixed;
+}
+
+/* Smooth Page & Tab Transitions */
+@keyframes panelEnter {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.panel-enter {
+  animation: panelEnter 280ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* Waveform bar animation */
+@keyframes wavePulse {
+  0%, 100% {
+    transform: scaleY(0.45);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+.wave-playing .wave-bar {
+  animation: wavePulse 1.1s ease-in-out infinite;
+}
+.wave-bar {
+  transform-origin: bottom;
+}
+
+/* Frosted Glassmorphism & Obsidian Noir Glass */
+.glass-card {
+  background: rgba(255, 255, 255, 0.68);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.88);
+  box-shadow: 0 14px 40px -14px rgba(18, 32, 43, 0.08);
+}
+.dark .glass-card {
+  background: rgba(13, 17, 26, 0.78);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  box-shadow:
+    0 24px 60px -22px rgba(0, 0, 0, 0.72),
+    inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+.noir-window {
+  background: rgba(255, 255, 255, 0.78);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  box-shadow: 0 28px 70px -20px rgba(18, 32, 43, 0.16);
+}
+.dark .noir-window {
+  background: linear-gradient(180deg, rgba(17, 22, 34, 0.94) 0%, rgba(10, 13, 20, 0.96) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  box-shadow:
+    0 32px 90px -24px rgba(0, 0, 0, 0.85),
+    0 0 60px -24px rgba(124, 200, 232, 0.22),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+.noir-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 12px;
+  border-radius: 9999px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  background: rgba(124, 200, 232, 0.14);
+  border: 1px solid rgba(124, 200, 232, 0.28);
+  color: #006783;
+}
+.dark .noir-badge {
+  background: rgba(124, 200, 232, 0.10);
+  border: 1px solid rgba(143, 224, 200, 0.24);
+  color: #A4E3FF;
+}
+
+@keyframes orbFloat {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+.orb-float {
+  animation: orbFloat 5s ease-in-out infinite;
+}
+
+@keyframes orbBreath {
+  0%, 100% {
+    transform: scale(0.94);
+    box-shadow: 0 0 0 0 rgba(124, 200, 232, 0.45), 0 0 28px rgba(143, 224, 200, 0.55);
+  }
+  50% {
+    transform: scale(1.08);
+    box-shadow: 0 0 0 14px rgba(124, 200, 232, 0), 0 0 42px rgba(143, 224, 200, 0.85);
+  }
+}
+.orb-breathing {
+  animation: orbBreath 1.8s ease-in-out infinite;
+}
+
+@keyframes circuitFlow {
+  to {
+    stroke-dashoffset: -36;
+  }
+}
+.circuit-dash {
+  stroke-dasharray: 6 6;
+  animation: circuitFlow 2.2s linear infinite;
+}
+
+@keyframes orbitSpin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+.orbit-spin {
+  animation: orbitSpin 28s linear infinite;
+}
+.orbit-spin-reverse {
+  animation: orbitSpin 28s linear infinite reverse;
+}
+
+.futuristic-grid {
+  background-image:
+    radial-gradient(circle at 1px 1px, rgba(0, 103, 131, 0.1) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+.dark .futuristic-grid {
+  background-image:
+    radial-gradient(circle at 1px 1px, rgba(164, 227, 255, 0.1) 1px, transparent 0);
+}
+@media (prefers-reduced-motion: reduce) {
+  .panel-enter,
+  .wave-playing .wave-bar,
+  .orb-float,
+  .orb-breathing,
+  .circuit-dash,
+  .orbit-spin,
+  .orbit-spin-reverse {
+    animation: none;
+  }
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "tx_1797356852571_a1bvm7u",
+    "userId": "user_3NQpXuW0Cm2zRhjhQ9IQpQHD0kr",
+    "receiptId": "RCPT-2026-833155",
+    "planTier": "Pro",
+    "billingCycle": "monthly",
+    "currency": "INR",
+    "amount": 749,
+    "amountDisplay": "₹749",
+    "method": "stripe_checkout",
+    "methodSummary": "Stripe Checkout",
+    "status": "pending",
+    "createdAt": "2026-12-15T17:47:32.572Z",
+    "stripeSessionId": "cs_test_a0X3sFuy8CMS8iB028KUsf2Hd6KiBjgpOzv2YjjpD6FYCzwqEZTjQYcIt4"
+  }
+]

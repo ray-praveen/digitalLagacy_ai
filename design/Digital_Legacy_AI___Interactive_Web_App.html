@@ -1,0 +1,1539 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Digital Legacy AI — Preserve What Matters. Pass It Forward.</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="ba157b6a7cc6f065===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'sky-aqua': '#7CC8E8',
+        'mist-aqua': '#9BD9E6',
+        'mint-glow': '#8FE0C8',
+        'ice-canvas': '#F4FAFD',
+        'cta-ink': '#12202B',
+        'success': '#0A6B58',
+        'warning': '#875212',
+        'light-primary': '#006783',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#7CC8E8',
+        'light-on-primary-container': '#00546B',
+        'light-secondary': '#0A6B58',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#9EEFD7',
+        'light-on-secondary-container': '#146F5C',
+        'light-tertiary': '#875212',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#F6B069',
+        'light-on-tertiary-container': '#724100',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F4FAFD',
+        'light-on-background': '#161D1F',
+        'light-surface': '#F4FAFD',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EEF5F7',
+        'light-surface-container': '#E9EFF2',
+        'light-surface-container-high': '#E3E9EC',
+        'light-surface-container-highest': '#DDE3E6',
+        'light-on-surface': '#161D1F',
+        'light-on-surface-variant': '#3F484D',
+        'light-outline': '#6F787D',
+        'light-outline-variant': '#BFC8CD',
+        'dark-primary': '#A4E3FF',
+        'dark-on-primary': '#003545',
+        'dark-primary-container': '#7CC8E8',
+        'dark-on-primary-container': '#00546B',
+        'dark-secondary': '#85D6BE',
+        'dark-on-secondary': '#00382C',
+        'dark-secondary-container': '#006653',
+        'dark-on-secondary-container': '#8FE1C8',
+        'dark-tertiary': '#FFD2A9',
+        'dark-on-tertiary': '#4A2800',
+        'dark-tertiary-container': '#F6B069',
+        'dark-on-tertiary-container': '#724100',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0E1417',
+        'dark-on-background': '#DDE3E6',
+        'dark-surface': '#0E1417',
+        'dark-surface-container-lowest': '#090F11',
+        'dark-surface-container-low': '#161D1F',
+        'dark-surface-container': '#1A2123',
+        'dark-surface-container-high': '#252B2D',
+        'dark-surface-container-highest': '#2F3638',
+        'dark-on-surface': '#DDE3E6',
+        'dark-on-surface-variant': '#BFC8CD',
+        'dark-outline': '#899297',
+        'dark-outline-variant': '#3F484D',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '14px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        '2xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Newsreader"', 'sans-serif'],
+        'headline': ['"Newsreader"', 'sans-serif'],
+        'title': ['"Figtree"', 'sans-serif'],
+        'body': ['"Figtree"', 'sans-serif'],
+        'label': ['"Figtree"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.75px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'headline-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'title-lg': ['22px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '500' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '23px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '300ms',
+        'surface-exit': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-exit': 'cubic-bezier(0.4, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;family=Figtree:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+
+    /* Atmospheric Sky-to-Mint Background */
+    .atmo-bg {
+      background: linear-gradient(155deg, #7CC8E8 0%, #9BD9E6 24%, #8FE0C8 56%, #F4FAFD 95%);
+      background-attachment: fixed;
+    }
+    .dark .atmo-bg {
+      background: linear-gradient(155deg, #09141C 0%, #0E1B24 38%, #0E2326 70%, #0E1417 100%);
+      background-attachment: fixed;
+    }
+
+    /* Smooth Page & Tab Transitions */
+    .view-panel {
+      display: none;
+      opacity: 0;
+      transform: translateY(8px);
+    }
+    .view-panel.active {
+      display: block;
+      animation: panelEnter 300ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    @keyframes panelEnter {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Waveform bar animation */
+    @keyframes wavePulse {
+      0%, 100% { transform: scaleY(0.45); }
+      50% { transform: scaleY(1); }
+    }
+    .wave-playing .wave-bar {
+      animation: wavePulse 1.1s ease-in-out infinite;
+    }
+    .wave-bar {
+      transform-origin: bottom;
+    }
+
+    /* Glass surface utility */
+    .glass-card {
+      background: rgba(255, 255, 255, 0.65);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid rgba(255, 255, 255, 0.85);
+      box-shadow: 0 12px 36px -12px rgba(18, 32, 43, 0.08);
+    }
+    .dark .glass-card {
+      background: rgba(22, 33, 42, 0.72);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      box-shadow: 0 12px 36px -12px rgba(0, 0, 0, 0.35);
+    }
+  </style>
+</head>
+<body class="atmo-bg font-body text-light-on-surface dark:text-dark-on-surface min-h-screen relative overflow-x-hidden antialiased">
+
+  <!-- Subtle Floating Radial Light Orbs -->
+  <div aria-hidden="true" class="pointer-events-none fixed inset-0 overflow-hidden z-0">
+    <div class="absolute -top-24 -left-24 w-96 h-96 rounded-full bg-light-surface-container-lowest/40 dark:bg-sky-aqua/10 blur-3xl"></div>
+    <div class="absolute top-1/3 -right-24 w-96 h-96 rounded-full bg-mint-glow/30 dark:bg-mint-glow/10 blur-3xl"></div>
+    <div class="absolute -bottom-24 left-1/3 w-96 h-96 rounded-full bg-sky-aqua/25 dark:bg-light-primary/10 blur-3xl"></div>
+  </div>
+
+  <!-- Prototype Flow Switcher Bar -->
+  <div class="sticky top-0 z-40 glass-card rounded-none border-x-0 border-t-0 px-gutter-md py-gutter-sm">
+    <div class="max-w-6xl mx-auto flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-xs">
+        <button id="flow-prev" type="button" class="inline-flex items-center gap-1 rounded-full px-3 py-1.5 bg-light-surface-container-lowest/70 dark:bg-dark-surface-container-high/70 border border-light-surface-container-lowest/90 dark:border-dark-outline-variant/40 text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-container-lowest transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">chevron_left</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Back</span>
+        </button>
+        <span id="flow-indicator" data-design-text-token="label-sm" class="font-label text-label-sm px-3 py-1.5 rounded-full bg-light-surface-container-lowest/50 dark:bg-dark-surface-container/60 text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">
+          Step 1/12 · Landing
+        </span>
+        <button id="flow-next" type="button" class="inline-flex items-center gap-1 rounded-full px-3 py-1.5 bg-gradient-to-r from-mist-aqua to-mint-glow text-cta-ink shadow-sm hover:-translate-y-0.5 transition-transform duration-state-change">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Next</span>
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">chevron_right</span>
+        </button>
+      </div>
+
+      <div class="flex items-center gap-gutter-sm">
+        <label class="sr-only" for="quick-jump">Jump to view</label>
+        <select id="quick-jump" class="hidden sm:block rounded-full bg-light-surface-container-lowest/70 dark:bg-dark-surface-container-high/80 border border-light-surface-container-lowest/90 dark:border-dark-outline-variant/40 text-light-on-surface dark:text-dark-on-surface font-label text-label-sm py-1.5 pl-3 pr-8 focus:ring-2 focus:ring-light-primary">
+          <option value="site">1. Landing Page</option>
+          <option value="security">2. Security &amp; Trust</option>
+          <option value="pricing">3. Pricing</option>
+          <option value="auth">4. Authentication</option>
+          <option value="setup">5. Onboarding Setup</option>
+          <option value="dash">6. Home Dashboard</option>
+          <option value="library">7. Library / Your Legacy</option>
+          <option value="collection">8. Collection Detail</option>
+          <option value="circle">9. Your Circle</option>
+          <option value="transfer">10. Transfer Plans</option>
+          <option value="settings">11. Settings &amp; Trust</option>
+          <option value="recipient">12. Recipient View</option>
+        </select>
+
+        <button id="theme-toggle" type="button" aria-label="Toggle dark mode" class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-light-surface-container-lowest/70 dark:bg-dark-surface-container-high/80 border border-light-surface-container-lowest/90 dark:border-dark-outline-variant/40 text-light-on-surface dark:text-dark-on-surface hover:scale-105 transition-transform duration-state-change">
+          <span id="theme-icon" class="material-symbols-outlined text-[18px]" aria-hidden="true">dark_mode</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- PART A & C (PUBLIC MARKETING, ONBOARDING & RECIPIENT SHELL)           -->
+  <!-- ===================================================================== -->
+  <div id="public-shell" class="relative z-10 min-h-screen flex flex-col">
+    <header class="sticky top-12 z-30 mx-gutter-md md:mx-auto md:max-w-6xl md:w-full mt-gutter-md">
+      <nav class="glass-card rounded-full px-gutter-lg py-3 flex items-center justify-between gap-gutter-md">
+        <button type="button" data-go="site" class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface flex items-center gap-gutter-sm">
+          <span class="w-8 h-8 rounded-full bg-gradient-to-br from-mist-aqua to-mint-glow flex items-center justify-center text-cta-ink">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">shield_with_heart</span>
+          </span>
+          <span data-design-text-token="title-lg" class="whitespace-nowrap">Digital Legacy AI</span>
+        </button>
+
+        <div class="hidden md:flex items-center gap-gutter-xl">
+          <button type="button" data-go="security" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors">
+            <span data-design-text-token="label-lg">Security</span>
+          </button>
+          <button type="button" data-go="pricing" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors">
+            <span data-design-text-token="label-lg">Pricing</span>
+          </button>
+          <button type="button" data-go="auth" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors">
+            <span data-design-text-token="label-lg">Log in</span>
+          </button>
+        </div>
+
+        <div class="flex items-center gap-gutter-sm">
+          <button type="button" data-go="auth" class="whitespace-nowrap shrink-0 rounded-full px-gutter-md md:px-gutter-lg py-2 md:py-2.5 bg-gradient-to-r from-mist-aqua to-mint-glow text-cta-ink shadow-sm hover:-translate-y-0.5 transition-transform duration-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Get started</span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main class="flex-1 max-w-6xl w-full mx-auto px-gutter-md md:px-gutter-lg py-gutter-xl">
+
+      <!-- 1. LANDING PAGE -->
+      <section id="view-site" class="view-panel active">
+        <div class="text-center max-w-3xl mx-auto py-gutter-xl">
+          <h1 class="font-headline text-display-lg-mobile md:text-display-lg text-light-on-surface dark:text-dark-on-surface text-balance">
+            <span data-design-text-token="display-lg">Preserve what matters.<br><em class="italic">Pass forward</em> what lasts.</span>
+          </h1>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant mt-gutter-lg max-w-2xl mx-auto text-pretty">
+            Store your important documents, family memories, and life lessons in one encrypted vault. Let LegacyLens AI organize them, and pass them to the people you love when you choose.
+          </p>
+          <div class="flex flex-wrap items-center justify-center gap-gutter-md mt-gutter-xl">
+            <button type="button" data-go="auth" class="rounded-full px-gutter-xl py-3.5 bg-gradient-to-r from-mist-aqua to-mint-glow text-cta-ink shadow-sm hover:-translate-y-0.5 hover:shadow-md transition-all duration-state-change">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Create your vault</span>
+            </button>
+            <button type="button" data-go="security" class="rounded-full px-gutter-xl py-3.5 glass-card text-light-on-surface dark:text-dark-on-surface hover:-translate-y-0.5 transition-transform duration-state-change">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">How we protect it</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- 3-Pillar Glass Cards -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch mt-gutter-lg">
+          <article class="glass-card rounded-2xl p-gutter-xl flex flex-col gap-gutter-md">
+            <div class="w-12 h-12 rounded-md bg-gradient-to-br from-mist-aqua to-mint-glow flex items-center justify-center text-cta-ink">
+              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">lock</span>
+            </div>
+            <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface">Securely store in your vault</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+              Keep identity documents, family photos, voice notes, and personal stories together in a private, client-encrypted digital vault.
+            </p>
+          </article>
+
+          <article class="glass-card rounded-2xl p-gutter-xl flex flex-col gap-gutter-md">
+            <div class="w-12 h-12 rounded-md bg-gradient-to-br from-mist-aqua to-mint-glow flex items-center justify-center text-cta-ink">
+              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">auto_awesome</span>
+            </div>
+            <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface">AI helps you curate what matters</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+              LegacyLens AI adds readable summaries, smart tagging, and natural-language search—only on the items you allow.
+            </p>
+          </article>
+
+          <article class="glass-card rounded-2xl p-gutter-xl flex flex-col gap-gutter-md">
+            <div class="w-12 h-12 rounded-md bg-gradient-to-br from-mist-aqua to-mint-glow flex items-center justify-center text-cta-ink">
+              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">diversity_1</span>
+            </div>
+            <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface">Transfer knowledge seamlessly</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+              Choose exactly who receives each collection, set milestone dates or two-trustee release rules, and pass wisdom forward.
+            </p>
+          </article>
+        </div>
+
+        <!-- How it works 3-step horizontal strip -->
+        <div class="mt-section">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-center text-light-on-surface dark:text-dark-on-surface mb-gutter-lg">
+            How it <em class="italic">works</em>
+          </h2>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <div class="glass-card rounded-xl p-gutter-lg flex items-start gap-gutter-md">
+              <span class="w-9 h-9 rounded-full bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center font-label text-label-lg shrink-0 tabular-nums">1</span>
+              <div>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Upload</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant mt-1">Photos, videos, voice notes, documents, and written stories.</p>
+              </div>
+            </div>
+            <div class="glass-card rounded-xl p-gutter-lg flex items-start gap-gutter-md">
+              <span class="w-9 h-9 rounded-full bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center font-label text-label-lg shrink-0 tabular-nums">2</span>
+              <div>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Organize</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant mt-1">LegacyLens AI suggests summaries, people, dates, and collections.</p>
+              </div>
+            </div>
+            <div class="glass-card rounded-xl p-gutter-lg flex items-start gap-gutter-md">
+              <span class="w-9 h-9 rounded-full bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center font-label text-label-lg shrink-0 tabular-nums">3</span>
+              <div>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Transfer</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant mt-1">Pick who gets what, and the exact milestone or condition when it opens.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom CTA Banner -->
+        <div class="glass-card rounded-2xl p-gutter-xl md:p-section text-center mt-section">
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface dark:text-dark-on-surface">
+            Start with <em class="italic">one memory.</em>
+          </h2>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant mt-gutter-sm mb-gutter-lg">
+            Free to begin. Your files remain encrypted and private to you.
+          </p>
+          <button type="button" data-go="auth" class="rounded-full px-gutter-xl py-3.5 bg-gradient-to-r from-mist-aqua to-mint-glow text-cta-ink shadow-sm hover:-translate-y-0.5 transition-transform duration-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Get started free</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- 2. SECURITY & TRUST PAGE -->
+      <section id="view-security" class="view-panel">
+        <div class="text-center max-w-2xl mx-auto py-gutter-lg">
+          <h1 data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg text-light-on-surface dark:text-dark-on-surface">
+            Built so you can <em class="italic">trust</em> it
+          </h1>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant mt-gutter-md">
+            Your family&#39;s history is deeply personal. Every layer of Digital Legacy AI is designed around consent, cryptography, and control.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg mt-gutter-lg">
+          <article class="glass-card rounded-2xl p-gutter-xl flex flex-col gap-gutter-md">
+            <div class="w-12 h-12 rounded-md bg-gradient-to-br from-mist-aqua to-mint-glow flex items-center justify-center text-cta-ink">
+              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">enhanced_encryption</span>
+            </div>
+            <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface">End-to-End Client-Side Encryption</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+              Files are encrypted on your device before they leave it. Only you—and the trustees you explicitly designate—hold the recovery keys.
+            </p>
+          </article>
+
+          <article class="glass-card rounded-2xl p-gutter-xl flex flex-col gap-gutter-md">
+            <div class="w-12 h-12 rounded-md bg-gradient-to-br from-mist-aqua to-mint-glow flex items-center justify-center text-cta-ink">
+              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">psychology</span>
+            </div>
+            <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface">User-Controlled AI</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+              LegacyLens AI reads only what you grant permission for, item by item. Your memories and documents are never used to train external AI models.
+            </p>
+          </article>
+
+          <article class="glass-card rounded-2xl p-gutter-xl flex flex-col gap-gutter-md">
+            <div class="w-12 h-12 rounded-md bg-gradient-to-br from-mist-aqua to-mint-glow flex items-center justify-center text-cta-ink">
+              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">verified_user</span>
+            </div>
+            <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface">Two-Trustee Posthumous Release</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+              Posthumous access is never triggered by guesswork. Two chosen trustees must independently confirm before locked legacy plans unlock.
+            </p>
+          </article>
+
+          <article class="glass-card rounded-2xl p-gutter-xl flex flex-col gap-gutter-md">
+            <div class="w-12 h-12 rounded-md bg-gradient-to-br from-mist-aqua to-mint-glow flex items-center justify-center text-cta-ink">
+              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">download</span>
+            </div>
+            <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface">Full Data Portability</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+              Export your entire vault in open formats or permanently erase your account and all backups at any moment with one confirmation.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- 3. PRICING PAGE -->
+      <section id="view-pricing" class="view-panel">
+        <div class="text-center max-w-2xl mx-auto py-gutter-lg">
+          <h1 data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg text-light-on-surface dark:text-dark-on-surface">
+            Simple, <em class="italic">fair</em> pricing
+          </h1>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant mt-gutter-md">
+            Start preserving for free, and upgrade when your family&#39;s archive grows.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch mt-gutter-lg">
+          <article class="glass-card rounded-2xl p-gutter-xl flex flex-col">
+            <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface">Free</h2>
+            <p class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface mt-gutter-sm tabular-nums">$0<span class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">/mo</span></p>
+            <ul class="space-y-gutter-sm my-gutter-lg flex-1">
+              <li class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                <span class="material-symbols-outlined text-[18px] text-light-secondary dark:text-dark-secondary" aria-hidden="true">check_circle</span>2 GB encrypted storage
+              </li>
+              <li class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                <span class="material-symbols-outlined text-[18px] text-light-secondary dark:text-dark-secondary" aria-hidden="true">check_circle</span>1 trusted person
+              </li>
+              <li class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                <span class="material-symbols-outlined text-[18px] text-light-secondary dark:text-dark-secondary" aria-hidden="true">check_circle</span>Basic AI tagging
+              </li>
+            </ul>
+            <button type="button" data-go="auth" class="w-full rounded-full py-3 glass-card text-light-on-surface dark:text-dark-on-surface hover:-translate-y-0.5 transition-transform">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Start free</span>
+            </button>
+          </article>
+
+          <article class="glass-card rounded-2xl p-gutter-xl flex flex-col ring-2 ring-sky-aqua">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface">Pro</h2>
+              <span data-design-text-token="label-sm" class="rounded-full px-3 py-1 bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">Most popular</span>
+            </div>
+            <p class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface mt-gutter-sm tabular-nums">$9<span class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">/mo</span></p>
+            <ul class="space-y-gutter-sm my-gutter-lg flex-1">
+              <li class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                <span class="material-symbols-outlined text-[18px] text-light-secondary dark:text-dark-secondary" aria-hidden="true">check_circle</span>100 GB encrypted storage
+              </li>
+              <li class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                <span class="material-symbols-outlined text-[18px] text-light-secondary dark:text-dark-secondary" aria-hidden="true">check_circle</span>5 trusted people
+              </li>
+              <li class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                <span class="material-symbols-outlined text-[18px] text-light-secondary dark:text-dark-secondary" aria-hidden="true">check_circle</span>Full LegacyLens AI companion
+              </li>
+              <li class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                <span class="material-symbols-outlined text-[18px] text-light-secondary dark:text-dark-secondary" aria-hidden="true">check_circle</span>Scheduled transfer plans
+              </li>
+            </ul>
+            <button type="button" data-go="auth" class="w-full rounded-full py-3 bg-gradient-to-r from-mist-aqua to-mint-glow text-cta-ink shadow-sm hover:-translate-y-0.5 transition-transform">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Choose Pro</span>
+            </button>
+          </article>
+
+          <article class="glass-card rounded-2xl p-gutter-xl flex flex-col">
+            <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface">Family</h2>
+            <p class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface mt-gutter-sm tabular-nums">$19<span class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">/mo</span></p>
+            <ul class="space-y-gutter-sm my-gutter-lg flex-1">
+              <li class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                <span class="material-symbols-outlined text-[18px] text-light-secondary dark:text-dark-secondary" aria-hidden="true">check_circle</span>1 TB encrypted storage
+              </li>
+              <li class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                <span class="material-symbols-outlined text-[18px] text-light-secondary dark:text-dark-secondary" aria-hidden="true">check_circle</span>Unlimited trusted circle
+              </li>
+              <li class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                <span class="material-symbols-outlined text-[18px] text-light-secondary dark:text-dark-secondary" aria-hidden="true">check_circle</span>Shared family vault
+              </li>
+            </ul>
+            <button type="button" data-go="auth" class="w-full rounded-full py-3 glass-card text-light-on-surface dark:text-dark-on-surface hover:-translate-y-0.5 transition-transform">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Choose Family</span>
+            </button>
+          </article>
+        </div>
+
+        <div class="glass-card rounded-xl p-gutter-lg text-center mt-gutter-xl max-w-3xl mx-auto">
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+            <span class="material-symbols-outlined text-[18px] text-light-secondary dark:text-dark-secondary mr-1" aria-hidden="true">verified</span>
+            Your plan never locks your family out—data and transfer plans stay safe for 12 months after a billing lapse.
+          </p>
+        </div>
+      </section>
+
+      <!-- 4. AUTHENTICATION PAGE -->
+      <section id="view-auth" class="view-panel">
+        <div class="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch py-gutter-lg">
+          <div class="rounded-2xl p-gutter-xl bg-gradient-to-br from-sky-aqua via-mist-aqua to-mint-glow text-cta-ink flex flex-col justify-between min-h-[380px] shadow-sm">
+            <div class="w-11 h-11 rounded-full bg-light-surface-container-lowest/70 flex items-center justify-center">
+              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">shield_with_heart</span>
+            </div>
+            <div>
+              <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-cta-ink">
+                Your memories.<br><em class="italic">Your legacy.</em>
+              </h1>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-cta-ink/80 mt-gutter-sm">
+                Create your private encrypted vault in minutes and invite the people who matter most.
+              </p>
+            </div>
+          </div>
+
+          <div class="glass-card rounded-2xl p-gutter-xl flex flex-col justify-center">
+            <div class="grid grid-cols-2 rounded-full p-1 bg-light-surface-container-low dark:bg-dark-surface-container mb-gutter-lg">
+              <button id="auth-tab-login" type="button" class="rounded-full py-2 font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant transition-all">Log in</button>
+              <button id="auth-tab-signup" type="button" class="rounded-full py-2 font-label text-label-lg bg-gradient-to-r from-mist-aqua to-mint-glow text-cta-ink shadow-sm transition-all">Sign up</button>
+            </div>
+
+            <form id="auth-form" class="space-y-gutter-md" onsubmit="return false;">
+              <div id="auth-name-wrap">
+                <label for="auth-name" class="block font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant mb-1">Full Name</label>
+                <input id="auth-name" type="text" value="Glenn Parker" class="w-full rounded px-gutter-md py-3 bg-light-surface-container-lowest/80 dark:bg-dark-surface-container-high border border-light-outline-variant/60 dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface font-body text-body-md focus:ring-2 focus:ring-light-primary focus:border-transparent">
+              </div>
+              <div>
+                <label for="auth-email" class="block font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant mb-1">Email</label>
+                <input id="auth-email" type="email" value="glenn@parkerfamily.org" class="w-full rounded px-gutter-md py-3 bg-light-surface-container-lowest/80 dark:bg-dark-surface-container-high border border-light-outline-variant/60 dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface font-body text-body-md focus:ring-2 focus:ring-light-primary focus:border-transparent">
+              </div>
+              <div>
+                <label for="auth-pass" class="block font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant mb-1">Password</label>
+                <input id="auth-pass" type="password" value="••••••••••••" class="w-full rounded px-gutter-md py-3 bg-light-surface-container-lowest/80 dark:bg-dark-surface-container-high border border-light-outline-variant/60 dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface font-body text-body-md focus:ring-2 focus:ring-light-primary focus:border-transparent">
+              </div>
+              <button id="auth-submit-btn" type="button" data-go="setup" class="w-full rounded-full py-3.5 bg-gradient-to-r from-mist-aqua to-mint-glow text-cta-ink shadow-sm hover:-translate-y-0.5 transition-transform">
+                <span id="auth-submit-label" data-design-text-token="label-lg" class="font-label text-label-lg">Create account</span>
+              </button>
+            </form>
+
+            <div class="grid grid-cols-2 gap-gutter-sm mt-gutter-md">
+              <button type="button" data-go="setup" class="rounded-full py-2.5 glass-card flex items-center justify-center gap-gutter-xs font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">ios</span>Apple
+              </button>
+              <button type="button" data-go="setup" class="rounded-full py-2.5 glass-card flex items-center justify-center gap-gutter-xs font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">account_circle</span>Google
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. ONBOARDING & VAULT SETUP FLOW (3 STEPS) -->
+      <section id="view-setup" class="view-panel">
+        <div class="max-w-2xl mx-auto py-gutter-lg">
+          <div class="flex items-center justify-between gap-gutter-md mb-gutter-lg">
+            <div>
+              <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface dark:text-dark-on-surface">
+                Secure your <em class="italic">vault</em>
+              </h1>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                Three quick steps to personalize your profile and lock your encryption key.
+              </p>
+            </div>
+            <span id="setup-step-badge" class="rounded-full px-3 py-1 bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm tabular-nums">Step 1 of 3</span>
+          </div>
+
+          <!-- Step 1: Profile Setup -->
+          <div id="setup-s1" class="glass-card rounded-2xl p-gutter-xl space-y-gutter-md">
+            <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface">Tell Us About Yourself</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+              <div>
+                <label class="block font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant mb-1">Full Name</label>
+                <input type="text" value="Glenn Parker" class="w-full rounded px-gutter-md py-2.5 bg-light-surface-container-lowest/80 dark:bg-dark-surface-container-high border border-light-outline-variant/60 text-light-on-surface dark:text-dark-on-surface font-body text-body-md">
+              </div>
+              <div>
+                <label class="block font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant mb-1">Phone</label>
+                <input type="tel" value="+1 (312) 555-0194" class="w-full rounded px-gutter-md py-2.5 bg-light-surface-container-lowest/80 dark:bg-dark-surface-container-high border border-light-outline-variant/60 text-light-on-surface dark:text-dark-on-surface font-body text-body-md tabular-nums">
+              </div>
+              <div>
+                <label class="block font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant mb-1">Date of Birth</label>
+                <input type="text" value="May 14, 1986" class="w-full rounded px-gutter-md py-2.5 bg-light-surface-container-lowest/80 dark:bg-dark-surface-container-high border border-light-outline-variant/60 text-light-on-surface dark:text-dark-on-surface font-body text-body-md">
+              </div>
+              <div>
+                <label class="block font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant mb-1">Country / Region</label>
+                <input type="text" value="United States" class="w-full rounded px-gutter-md py-2.5 bg-light-surface-container-lowest/80 dark:bg-dark-surface-container-high border border-light-outline-variant/60 text-light-on-surface dark:text-dark-on-surface font-body text-body-md">
+              </div>
+              <div class="md:col-span-2">
+                <label class="block font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant mb-1">Address</label>
+                <input type="text" value="418 Maplewood Ave, Evanston, IL" class="w-full rounded px-gutter-md py-2.5 bg-light-surface-container-lowest/80 dark:bg-dark-surface-container-high border border-light-outline-variant/60 text-light-on-surface dark:text-dark-on-surface font-body text-body-md">
+              </div>
+            </div>
+            <div class="flex justify-end pt-gutter-sm">
+              <button type="button" onclick="setSetupStep(2)" class="rounded-full px-gutter-xl py-3 bg-gradient-to-r from-mist-aqua to-mint-glow text-cta-ink shadow-sm">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Continue to verification</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Step 2: Email Verification -->
+          <div id="setup-s2" class="glass-card rounded-2xl p-gutter-xl space-y-gutter-lg" hidden>
+            <div>
+              <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface">Verify your email</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant mt-1">
+                Enter the 6-digit verification code sent to glenn@parkerfamily.org.
+              </p>
+            </div>
+            <div class="grid grid-cols-6 gap-gutter-sm max-w-md">
+              <input type="text" maxlength="1" value="4" class="text-center rounded py-3.5 bg-light-surface-container-lowest/90 dark:bg-dark-surface-container-high border border-light-outline-variant font-headline text-title-lg tabular-nums">
+              <input type="text" maxlength="1" value="8" class="text-center rounded py-3.5 bg-light-surface-container-lowest/90 dark:bg-dark-surface-container-high border border-light-outline-variant font-headline text-title-lg tabular-nums">
+              <input type="text" maxlength="1" value="1" class="text-center rounded py-3.5 bg-light-surface-container-lowest/90 dark:bg-dark-surface-container-high border border-light-outline-variant font-headline text-title-lg tabular-nums">
+              <input type="text" maxlength="1" value="9" class="text-center rounded py-3.5 bg-light-surface-container-lowest/90 dark:bg-dark-surface-container-high border border-light-outline-variant font-headline text-title-lg tabular-nums">
+              <input type="text" maxlength="1" value="2" class="text-center rounded py-3.5 bg-light-surface-container-lowest/90 dark:bg-dark-surface-container-high border border-light-outline-variant font-headline text-title-lg tabular-nums">
+              <input type="text" maxlength="1" value="7" class="text-center rounded py-3.5 bg-light-surface-container-lowest/90 dark:bg-dark-surface-container-high border border-light-outline-variant font-headline text-title-lg tabular-nums">
+            </div>
+            <div class="flex items-center justify-between pt-gutter-sm">
+              <button type="button" onclick="setSetupStep(1)" class="rounded-full px-gutter-lg py-2.5 glass-card font-label text-label-lg">Back</button>
+              <button type="button" onclick="setSetupStep(3)" class="rounded-full px-gutter-xl py-3 bg-gradient-to-r from-mist-aqua to-mint-glow text-cta-ink shadow-sm">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Verify code</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Step 3: Recovery Key & Biometrics -->
+          <div id="setup-s3" class="glass-card rounded-2xl p-gutter-xl space-y-gutter-lg" hidden>
+            <div>
+              <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface">Save your recovery key</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant mt-1">
+                Write down these 9 words in order. They are the only way back into your encrypted vault if you lose your device.
+              </p>
+            </div>
+            <div class="grid grid-cols-3 gap-gutter-sm">
+              <div class="rounded bg-light-surface-container-lowest/85 dark:bg-dark-surface-container-high p-3 text-center font-headline text-title-lg">amber</div>
+              <div class="rounded bg-light-surface-container-lowest/85 dark:bg-dark-surface-container-high p-3 text-center font-headline text-title-lg">harbor</div>
+              <div class="rounded bg-light-surface-container-lowest/85 dark:bg-dark-surface-container-high p-3 text-center font-headline text-title-lg">quiet</div>
+              <div class="rounded bg-light-surface-container-lowest/85 dark:bg-dark-surface-container-high p-3 text-center font-headline text-title-lg">maple</div>
+              <div class="rounded bg-light-surface-container-lowest/85 dark:bg-dark-surface-container-high p-3 text-center font-headline text-title-lg">river</div>
+              <div class="rounded bg-light-surface-container-lowest/85 dark:bg-dark-surface-container-high p-3 text-center font-headline text-title-lg">lantern</div>
+              <div class="rounded bg-light-surface-container-lowest/85 dark:bg-dark-surface-container-high p-3 text-center font-headline text-title-lg">orbit</div>
+              <div class="rounded bg-light-surface-container-lowest/85 dark:bg-dark-surface-container-high p-3 text-center font-headline text-title-lg">willow</div>
+              <div class="rounded bg-light-surface-container-lowest/85 dark:bg-dark-surface-container-high p-3 text-center font-headline text-title-lg">cedar</div>
+            </div>
+            <div class="flex items-center justify-between py-2 border-t border-light-outline-variant/40">
+              <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface">Require Passkey or Face ID to unlock</span>
+              <button type="button" role="switch" aria-checked="true" onclick="toggleSwitch(this)" class="w-12 h-7 rounded-full bg-gradient-to-r from-mist-aqua to-mint-glow p-1 transition-colors flex items-center justify-end">
+                <span class="w-5 h-5 rounded-full bg-light-surface-container-lowest shadow-sm"></span>
+              </button>
+            </div>
+            <div class="flex items-center justify-between pt-gutter-sm">
+              <button type="button" onclick="setSetupStep(2)" class="rounded-full px-gutter-lg py-2.5 glass-card font-label text-label-lg">Back</button>
+              <button type="button" data-go="dash" class="rounded-full px-gutter-xl py-3 bg-gradient-to-r from-mist-aqua to-mint-glow text-cta-ink shadow-sm">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">I saved my key, open my vault</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 12. RECIPIENT VIEW (UNLOCKED DELIVERY EXPERIENCE) -->
+      <section id="view-recipient" class="view-panel">
+        <div class="max-w-2xl mx-auto text-center py-gutter-xl space-y-gutter-lg">
+          <span data-design-text-token="label-sm" class="inline-flex items-center rounded-full px-4 py-1.5 bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">
+            June 2031 · Unlocked Milestone
+          </span>
+          <h1 data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg text-light-on-surface dark:text-dark-on-surface">
+            A message from <em class="italic">Dad</em>
+          </h1>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant">
+            Glenn saved this for your 18th birthday.
+          </p>
+
+          <article class="glass-card rounded-2xl p-gutter-md text-left">
+            <div class="relative rounded-xl overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCGHytVGHrBdQVQ_lawfSFcHa94mQUcNu_caF5ioXe3QaB0Yzd4f6Xr8aqEqu7wiSZVIyu1r2r8hi14v51nuVyFqoFVOVuBwZ-B4sXStzL0a6HOfoU2VEkfU5ITT89bcizlgmp0WkFqI6uOcqY8Us7TreQ14A3WWSs_hzShoK1yXHkyiCzYO7Fr_2bsy2p_GY_ry1CKE-VOUgxc7caNeHrWR4EW_TTk5HXxaflg9AP9KURGrAMp7QPjCnbb" alt="Glenn holding newborn Connor" class="w-full h-72 object-cover" data-stitch-original-src="f64707775be704c8===../../images/connor_born_video.jpg">
+              <div class="absolute inset-0 bg-gradient-to-t from-cta-ink/70 via-transparent to-transparent flex items-end justify-between p-gutter-lg">
+                <div>
+                  <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-surface-container-lowest">When you were born</h2>
+                  <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-surface-container-lowest/80 tabular-nums">Video · 1:10</p>
+                </div>
+                <button id="recipient-play-btn" type="button" onclick="toggleRecipientPlay()" aria-label="Play video message" class="w-12 h-12 rounded-full bg-gradient-to-r from-mist-aqua to-mint-glow text-cta-ink flex items-center justify-center shadow-md hover:scale-105 transition-transform">
+                  <span id="recipient-play-icon" class="material-symbols-outlined text-[24px]" aria-hidden="true">play_arrow</span>
+                </button>
+              </div>
+            </div>
+            <p data-design-text-token="title-lg" class="font-headline italic text-title-lg text-light-on-surface dark:text-dark-on-surface p-gutter-md">
+              “When you came into my life, everything changed. Suddenly, the world felt a little brighter, my heart a little fuller...”
+            </p>
+          </article>
+
+          <div class="pt-gutter-sm">
+            <button type="button" data-go="collection" class="rounded-full px-gutter-xl py-3.5 bg-gradient-to-r from-mist-aqua to-mint-glow text-cta-ink shadow-sm hover:-translate-y-0.5 transition-transform">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Open all stories</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="py-gutter-xl text-center text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-sm">
+      © 2026 Digital Legacy AI · Preserve What Matters. Pass It Forward.
+    </footer>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- PART B: AUTHENTICATED WEB WORKSPACE                                   -->
+  <!-- ===================================================================== -->
+  <div id="app-shell" class="relative z-10 min-h-screen flex flex-col md:flex-row" hidden>
+
+    <!-- Persistent Frosted-Glass Left Sidebar (Desktop) -->
+    <aside class="hidden md:flex md:w-64 shrink-0 flex-col glass-card rounded-none border-y-0 border-l-0 p-gutter-lg min-h-screen sticky top-0">
+      <button type="button" data-go="site" class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface flex items-center gap-gutter-sm mb-gutter-xl px-2">
+        <span class="w-8 h-8 rounded-full bg-gradient-to-br from-mist-aqua to-mint-glow flex items-center justify-center text-cta-ink">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">shield_with_heart</span>
+        </span>
+        <span data-design-text-token="title-lg">Digital Legacy AI</span>
+      </button>
+
+      <nav class="flex flex-col gap-gutter-xs flex-1" aria-label="Workspace navigation">
+        <button type="button" data-go="dash" class="side-nav-item flex items-center gap-gutter-md px-gutter-md py-3 rounded-xl font-label text-label-lg text-left transition-all">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">home</span>
+          <span data-design-text-token="label-lg">Home</span>
+        </button>
+        <button type="button" data-go="library" class="side-nav-item flex items-center gap-gutter-md px-gutter-md py-3 rounded-xl font-label text-label-lg text-left transition-all">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">auto_stories</span>
+          <span data-design-text-token="label-lg">Library</span>
+        </button>
+        <button type="button" data-go="circle" class="side-nav-item flex items-center gap-gutter-md px-gutter-md py-3 rounded-xl font-label text-label-lg text-left transition-all">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">group</span>
+          <span data-design-text-token="label-lg">Your Circle</span>
+        </button>
+        <button type="button" data-go="transfer" class="side-nav-item flex items-center gap-gutter-md px-gutter-md py-3 rounded-xl font-label text-label-lg text-left transition-all">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">schedule_send</span>
+          <span data-design-text-token="label-lg">Transfer plans</span>
+        </button>
+        <button type="button" data-go="settings" class="side-nav-item flex items-center gap-gutter-md px-gutter-md py-3 rounded-xl font-label text-label-lg text-left transition-all">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">verified_user</span>
+          <span data-design-text-token="label-lg">Settings &amp; trust</span>
+        </button>
+      </nav>
+
+      <button type="button" onclick="openUploadModal(1)" class="w-full rounded-full py-3 bg-gradient-to-r from-mist-aqua to-mint-glow text-cta-ink shadow-sm hover:-translate-y-0.5 transition-transform flex items-center justify-center gap-gutter-xs mt-gutter-lg">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">Upload</span>
+      </button>
+    </aside>
+
+    <!-- Main Workspace Column -->
+    <div class="flex-1 flex flex-col min-w-0 pb-24 md:pb-0">
+      <!-- Top Utility Bar -->
+      <header class="px-gutter-md md:px-gutter-xl pt-gutter-lg pb-gutter-sm flex items-center justify-between gap-gutter-md">
+        <div class="relative flex-1 max-w-lg">
+          <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant dark:text-dark-on-surface-variant absolute left-4 top-1/2 -translate-y-1/2" aria-hidden="true">search</span>
+          <input type="search" placeholder="Search memories, documents, or ask LegacyLens AI..." class="w-full rounded-full pl-11 pr-gutter-md py-2.5 glass-card text-light-on-surface dark:text-dark-on-surface font-body text-body-md placeholder:text-light-on-surface-variant dark:placeholder:text-dark-on-surface-variant focus:ring-2 focus:ring-light-primary border-0">
+        </div>
+        <div class="flex items-center gap-gutter-sm">
+          <button type="button" aria-label="Notifications" onclick="toggleToast(&#39;LegacyLens AI found 14 new photos from summer 2025.&#39;)" class="w-10 h-10 rounded-full glass-card flex items-center justify-center text-light-on-surface dark:text-dark-on-surface relative">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">notifications</span>
+            <span class="w-2 h-2 rounded-full bg-light-secondary absolute top-2.5 right-2.5"></span>
+          </button>
+          <button type="button" data-go="settings" class="w-10 h-10 rounded-full overflow-hidden border-2 border-light-surface-container-lowest">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAZbHrVQqOAfLuqTRlk7i22Uujjb0Z57KFVB9Vr4kLiBsQefdE8XeWoWEX3x5Jg_wDkC2-ApxIATswoR6S_FfqB0vJq932rjstyv4oW6EpadjFCn9kJk-jXYakKDZBV_4wGbgXZgCbKLunO7cv_DigF-BLiwf9ItfCDgzICcOqQ2LreLBJtr1e1dj4dXlCVpP4Uq0tsijDc-1WAOu3IX7YrztRS9GmFdi01tQ-BQBU_pGva3MBRGQ" alt="Glenn Parker" class="w-full h-full object-cover" data-stitch-original-src="b3614d3b4191b6fc===../../images/avatar_glenn.jpg">
+          </button>
+        </div>
+      </header>
+
+      <main class="flex-1 px-gutter-md md:px-gutter-xl py-gutter-md max-w-5xl w-full">
+
+        <!-- 6. HOME DASHBOARD -->
+        <section id="view-dash" class="view-panel">
+          <div class="flex flex-wrap items-center justify-between gap-gutter-md mb-gutter-lg">
+            <div>
+              <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface dark:text-dark-on-surface">
+                Hello, Glenn
+              </h1>
+              <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                Your <em class="font-headline italic">Legacy</em> at a glance
+              </p>
+            </div>
+            <button type="button" onclick="openUploadModal(1)" class="rounded-full px-gutter-lg py-2.5 bg-gradient-to-r from-mist-aqua to-mint-glow text-cta-ink shadow-sm hover:-translate-y-0.5 transition-transform flex items-center gap-gutter-xs">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Upload</span>
+            </button>
+          </div>
+
+          <!-- Legacy Completeness Card -->
+          <article class="glass-card rounded-2xl p-gutter-xl mb-gutter-lg">
+            <div class="flex items-center justify-between gap-gutter-md mb-gutter-sm">
+              <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface">Legacy completeness</h2>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-primary dark:text-dark-primary tabular-nums">68%</span>
+            </div>
+            <div class="w-full h-2.5 rounded-full bg-light-surface-container-low dark:bg-dark-surface-container overflow-hidden mb-gutter-md">
+              <div class="h-full rounded-full bg-gradient-to-r from-sky-aqua via-mist-aqua to-mint-glow transition-all duration-500" style="width: 68%"></div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-sm">
+              <div class="rounded-xl p-3 bg-light-surface-container-lowest/60 dark:bg-dark-surface-container/60 flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-[18px] text-light-secondary dark:text-dark-secondary" aria-hidden="true">check_circle</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md">Add a memory</span>
+              </div>
+              <div class="rounded-xl p-3 bg-light-surface-container-lowest/60 dark:bg-dark-surface-container/60 flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-[18px] text-light-secondary dark:text-dark-secondary" aria-hidden="true">check_circle</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md">Invite a trustee</span>
+              </div>
+              <button type="button" data-go="transfer" class="rounded-xl p-3 bg-light-surface-container-lowest/60 dark:bg-dark-surface-container/60 flex items-center gap-gutter-sm text-left hover:bg-light-surface-container-lowest transition-colors">
+                <span class="material-symbols-outlined text-[18px] text-light-outline dark:text-dark-outline" aria-hidden="true">radio_button_unchecked</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md">Set Connor&#39;s plan</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- LegacyLens AI Proactive Suggestions -->
+          <div class="glass-card rounded-2xl p-gutter-xl mb-gutter-lg">
+            <div class="flex items-center gap-gutter-sm mb-gutter-md">
+              <span class="material-symbols-outlined text-[20px] text-light-primary dark:text-dark-primary" aria-hidden="true">auto_awesome</span>
+              <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface">We&#39;ve suggested 3 actions for your legacy</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md">
+              <button type="button" onclick="openUploadModal(1)" class="rounded-xl p-gutter-md bg-light-surface-container-lowest/70 dark:bg-dark-surface-container-high/70 border border-light-surface-container-lowest/90 dark:border-dark-outline-variant/40 text-left hover:-translate-y-0.5 transition-transform">
+                <span class="font-label text-label-sm text-light-primary dark:text-dark-primary">Story prompt</span>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md mt-1">Time in the military</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant mt-1">Record a 2-minute voice note about what those years taught you.</p>
+              </button>
+              <button type="button" onclick="openUploadModal(1)" class="rounded-xl p-gutter-md bg-light-surface-container-lowest/70 dark:bg-dark-surface-container-high/70 border border-light-surface-container-lowest/90 dark:border-dark-outline-variant/40 text-left hover:-translate-y-0.5 transition-transform">
+                <span class="font-label text-label-sm text-light-primary dark:text-dark-primary">Documents Vault</span>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md mt-1">Banking &amp; savings</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant mt-1">Add account locations for Brittney and Mark Ellis.</p>
+              </button>
+              <button type="button" onclick="openUploadModal(1)" class="rounded-xl p-gutter-md bg-light-surface-container-lowest/70 dark:bg-dark-surface-container-high/70 border border-light-surface-container-lowest/90 dark:border-dark-outline-variant/40 text-left hover:-translate-y-0.5 transition-transform">
+                <span class="font-label text-label-sm text-light-primary dark:text-dark-primary">Instructions</span>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md mt-1">Things in the safe</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant mt-1">List heirlooms and deeds stored in the home safe.</p>
+              </button>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+            <article class="glass-card rounded-2xl p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <div>
+                <span class="inline-flex items-center gap-1 rounded-full px-3 py-1 bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm mb-gutter-sm">
+                  <span class="material-symbols-outlined text-[14px]" aria-hidden="true">auto_awesome</span>Smart album suggestion
+                </span>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface">
+                  14 new photos from summer 2025. Add them to “Family road trips”?
+                </p>
+              </div>
+              <div>
+                <button type="button" data-go="collection" class="rounded-full px-gutter-lg py-2.5 glass-card font-label text-label-lg hover:-translate-y-0.5 transition-transform">
+                  Review album
+                </button>
+              </div>
+            </article>
+
+            <article class="glass-card rounded-2xl p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <div>
+                <span class="inline-flex items-center gap-1 rounded-full px-3 py-1 bg-light-tertiary-container text-light-on-tertiary-container font-label text-label-sm mb-gutter-sm">
+                  Next step
+                </span>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface">
+                  Connor has no transfer plan yet. Choose which stories open on his 18th birthday.
+                </p>
+              </div>
+              <div>
+                <button type="button" data-go="transfer" class="rounded-full px-gutter-lg py-2.5 bg-gradient-to-r from-mist-aqua to-mint-glow text-cta-ink font-label text-label-lg shadow-sm hover:-translate-y-0.5 transition-transform">
+                  Set up plan
+                </button>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- 7. LIBRARY / YOUR LEGACY -->
+        <section id="view-library" class="view-panel">
+          <div class="mb-gutter-lg">
+            <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface dark:text-dark-on-surface">
+              Your <em class="italic">Legacy</em>
+            </h1>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant mt-1">
+              Everything you have preserved, organized into encrypted vault collections.
+            </p>
+          </div>
+
+          <!-- Category Filter Pills -->
+          <div class="flex flex-wrap items-center gap-gutter-sm mb-gutter-lg" role="tablist" aria-label="Filter collections">
+            <button type="button" onclick="filterLibrary(&#39;all&#39;, this)" class="lib-filter rounded-full px-4 py-1.5 bg-gradient-to-r from-mist-aqua to-mint-glow text-cta-ink font-label text-label-sm">All</button>
+            <button type="button" onclick="filterLibrary(&#39;story&#39;, this)" class="lib-filter rounded-full px-4 py-1.5 glass-card font-label text-label-sm">Story</button>
+            <button type="button" onclick="filterLibrary(&#39;wishes&#39;, this)" class="lib-filter rounded-full px-4 py-1.5 glass-card font-label text-label-sm">Wishes</button>
+            <button type="button" onclick="filterLibrary(&#39;values&#39;, this)" class="lib-filter rounded-full px-4 py-1.5 glass-card font-label text-label-sm">Values</button>
+            <button type="button" onclick="filterLibrary(&#39;memories&#39;, this)" class="lib-filter rounded-full px-4 py-1.5 glass-card font-label text-label-sm">Memories</button>
+            <button type="button" onclick="filterLibrary(&#39;documents&#39;, this)" class="lib-filter rounded-full px-4 py-1.5 glass-card font-label text-label-sm">Documents</button>
+            <button type="button" onclick="filterLibrary(&#39;knowledge&#39;, this)" class="lib-filter rounded-full px-4 py-1.5 glass-card font-label text-label-sm">Knowledge</button>
+          </div>
+
+          <!-- Vault Collection Grid -->
+          <div id="library-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+            <button type="button" data-cat="memories" data-go="collection" class="lib-card glass-card rounded-2xl p-gutter-lg text-left hover:-translate-y-0.5 transition-transform flex flex-col gap-gutter-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCJBL9BXMnYeudVHylQcz8477L8QCCN9oaeivNbe43n4A57WWQYZt__jqGbKP54tL8PPSiwn0Hu12sTRgVsQZqWQvbl1gYsdl5gx-PODKKR8mwQk1y1Wkhw62hISLlPloZmN7VyYPBUODT8UFihXiSo2fh5U0yaOlQ3yrfmUyqty1KRBzlcdpPyL0h-ncZwYzK41RWAxLDac6bglSpRYXEytmMW5IRBIYTdCo7nGxre-uudosHziJJcdjE" alt="Family memories" class="w-full h-36 object-cover rounded-xl mb-1" data-stitch-original-src="65d474d2cea0c6f2===../../images/memorable_trips.jpg">
+              <h2 data-design-text-token="title-lg" class="font-headline text-title-lg">Memories</h2>
+              <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">412 items · Photos &amp; videos</p>
+            </button>
+
+            <button type="button" data-cat="documents" data-go="collection" class="lib-card glass-card rounded-2xl p-gutter-lg text-left hover:-translate-y-0.5 transition-transform flex flex-col gap-gutter-sm">
+              <div class="w-11 h-11 rounded-md bg-gradient-to-br from-mist-aqua to-mint-glow flex items-center justify-center text-cta-ink">
+                <span class="material-symbols-outlined text-[22px]" aria-hidden="true">folder_managed</span>
+              </div>
+              <h2 data-design-text-token="title-lg" class="font-headline text-title-lg">Documents Vault</h2>
+              <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">28 files · encrypted</p>
+            </button>
+
+            <button type="button" data-cat="knowledge values" data-go="collection" class="lib-card glass-card rounded-2xl p-gutter-lg text-left hover:-translate-y-0.5 transition-transform flex flex-col gap-gutter-sm">
+              <div class="w-11 h-11 rounded-md bg-gradient-to-br from-mist-aqua to-mint-glow flex items-center justify-center text-cta-ink">
+                <span class="material-symbols-outlined text-[22px]" aria-hidden="true">lightbulb</span>
+              </div>
+              <h2 data-design-text-token="title-lg" class="font-headline text-title-lg">Knowledge Vault</h2>
+              <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">17 life lessons</p>
+            </button>
+
+            <button type="button" data-cat="story" data-go="collection" class="lib-card glass-card rounded-2xl p-gutter-lg text-left hover:-translate-y-0.5 transition-transform flex flex-col gap-gutter-sm">
+              <div class="w-11 h-11 rounded-md bg-gradient-to-br from-mist-aqua to-mint-glow flex items-center justify-center text-cta-ink">
+                <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu_book</span>
+              </div>
+              <h2 data-design-text-token="title-lg" class="font-headline text-title-lg">Family Stories</h2>
+              <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">9 stories</p>
+            </button>
+
+            <button type="button" data-cat="wishes" data-go="transfer" class="lib-card glass-card rounded-2xl p-gutter-lg text-left hover:-translate-y-0.5 transition-transform flex flex-col gap-gutter-sm">
+              <div class="w-11 h-11 rounded-md bg-gradient-to-br from-mist-aqua to-mint-glow flex items-center justify-center text-cta-ink">
+                <span class="material-symbols-outlined text-[22px]" aria-hidden="true">favorite</span>
+              </div>
+              <h2 data-design-text-token="title-lg" class="font-headline text-title-lg">Notes for My Children</h2>
+              <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">6 personal wishes</p>
+            </button>
+
+            <button type="button" data-cat="memories story" data-go="collection" class="lib-card glass-card rounded-2xl p-gutter-lg text-left hover:-translate-y-0.5 transition-transform flex flex-col gap-gutter-sm">
+              <div class="w-11 h-11 rounded-md bg-gradient-to-br from-mist-aqua to-mint-glow flex items-center justify-center text-cta-ink">
+                <span class="material-symbols-outlined text-[22px]" aria-hidden="true">luggage</span>
+              </div>
+              <h2 data-design-text-token="title-lg" class="font-headline text-title-lg">Memorable Trips</h2>
+              <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">6 trips · 142 photos</p>
+            </button>
+
+            <button type="button" data-cat="documents" data-go="collection" class="lib-card glass-card rounded-2xl p-gutter-lg text-left hover:-translate-y-0.5 transition-transform flex flex-col gap-gutter-sm">
+              <div class="w-11 h-11 rounded-md bg-gradient-to-br from-mist-aqua to-mint-glow flex items-center justify-center text-cta-ink">
+                <span class="material-symbols-outlined text-[22px]" aria-hidden="true">gavel</span>
+              </div>
+              <h2 data-design-text-token="title-lg" class="font-headline text-title-lg">Executing My Will</h2>
+              <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">4 documents · 3 beneficiaries</p>
+            </button>
+          </div>
+        </section>
+
+        <!-- 8. COLLECTION DETAIL VIEW -->
+        <section id="view-collection" class="view-panel">
+          <button type="button" data-go="library" class="inline-flex items-center gap-1 font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface mb-gutter-sm">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">chevron_left</span>
+            <span>Library › Memories</span>
+          </button>
+
+          <div class="flex flex-wrap items-end justify-between gap-gutter-md mb-gutter-lg">
+            <div>
+              <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface dark:text-dark-on-surface">
+                Family road <em class="italic">trips</em>
+              </h1>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant mt-1">
+                Jumping in the RV, visiting friends and exploring new places.
+              </p>
+            </div>
+            <button type="button" onclick="openUploadModal(1)" class="rounded-full px-gutter-lg py-2.5 bg-gradient-to-r from-mist-aqua to-mint-glow text-cta-ink shadow-sm hover:-translate-y-0.5 transition-transform flex items-center gap-gutter-xs">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Add to this collection</span>
+            </button>
+          </div>
+
+          <!-- Media Cards -->
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch mb-gutter-xl">
+            <article class="glass-card rounded-2xl p-gutter-md flex flex-col gap-gutter-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAyZtPtzRlEGge8VwTK-NyuwmnTYSzFe5W5MuChx838bT2RtSJ1Mr8W6Cajh6pP9J6QrjFf-srjHlfwmlsOTIq3xycmp2dVx2rRYaMGLwc0P4bf4UOoHkyqC9rDM7L3_hDsW_5XKJ6mt8_uoP1XBtLU5Wbl8WQUQEVqOmhOmFE2MCW2Gbdq52FDpu0K9L4zKK1UlUyhBsFc39o6fjWjWktJca4MCaAZD5pJsyJw9oCe4THMeYbTNN4Ihuk" alt="First stop, Michigan" class="w-full h-44 object-cover rounded-xl" data-stitch-original-src="df8839acd16fb646===../../images/family_michigan.jpg">
+              <h2 data-design-text-token="title-lg" class="font-headline text-title-lg">First stop, Michigan</h2>
+              <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">Summer 2025 · 8 photos</p>
+            </article>
+
+            <article class="glass-card rounded-2xl p-gutter-md flex flex-col gap-gutter-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDEfSXq-JueehTS7_FgkWaxN9jxXvONnBW1FM5qedgMP5k9NXAfNmWQDbY6ZsBpjne880f1lSQqQgIafArSCrxfrWM85A4z94V7Sax3WriAQb-Jj9g3kDtMNN7qTXop8wkRcCrONsnE4ExdtiIF4-x8TsyXxUHcddMHoxQB_LzDgCWh6C434Um8Tk45DA_XpdP-njkHTqtKE--_OqodRPRf8jXsmIy1b8BXobc6ykKCD7529F6OzqqHcA" alt="Next stop, Toronto" class="w-full h-44 object-cover rounded-xl" data-stitch-original-src="429a377cb1439dd6===../../images/family_toronto.jpg">
+              <h2 data-design-text-token="title-lg" class="font-headline text-title-lg">Next stop, Toronto</h2>
+              <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">Summer 2025 · 1 video</p>
+            </article>
+
+            <article class="glass-card rounded-2xl p-gutter-md flex flex-col gap-gutter-sm">
+              <div class="relative">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCGHytVGHrBdQVQ_lawfSFcHa94mQUcNu_caF5ioXe3QaB0Yzd4f6Xr8aqEqu7wiSZVIyu1r2r8hi14v51nuVyFqoFVOVuBwZ-B4sXStzL0a6HOfoU2VEkfU5ITT89bcizlgmp0WkFqI6uOcqY8Us7TreQ14A3WWSs_hzShoK1yXHkyiCzYO7Fr_2bsy2p_GY_ry1CKE-VOUgxc7caNeHrWR4EW_TTk5HXxaflg9AP9KURGrAMp7QPjCnbb" alt="When Connor was born" class="w-full h-44 object-cover rounded-xl" data-stitch-original-src="f64707775be704c8===../../images/connor_born_video.jpg">
+                <span class="absolute bottom-2 left-2 rounded-full px-2.5 py-0.5 bg-cta-ink/75 text-light-surface-container-lowest font-label text-label-sm tabular-nums">▶ 1:10</span>
+              </div>
+              <h2 data-design-text-token="title-lg" class="font-headline text-title-lg">When Connor was born</h2>
+              <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Video · 1:10 · for Connor</p>
+            </article>
+          </div>
+
+          <!-- LegacyLens AI Interactive Card + Contextual Voice Note -->
+          <article class="glass-card rounded-2xl p-gutter-xl grid grid-cols-1 md:grid-cols-2 gap-gutter-xl items-center">
+            <div class="relative rounded-xl overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAyZtPtzRlEGge8VwTK-NyuwmnTYSzFe5W5MuChx838bT2RtSJ1Mr8W6Cajh6pP9J6QrjFf-srjHlfwmlsOTIq3xycmp2dVx2rRYaMGLwc0P4bf4UOoHkyqC9rDM7L3_hDsW_5XKJ6mt8_uoP1XBtLU5Wbl8WQUQEVqOmhOmFE2MCW2Gbdq52FDpu0K9L4zKK1UlUyhBsFc39o6fjWjWktJca4MCaAZD5pJsyJw9oCe4THMeYbTNN4Ihuk" alt="Lake Michigan family photo with face tags" class="w-full h-64 object-cover" data-stitch-original-src="df8839acd16fb646===../../images/family_michigan.jpg">
+              <div class="absolute bottom-3 left-3 right-3 flex flex-wrap items-center gap-gutter-xs">
+                <span class="rounded-full px-3 py-1 bg-light-surface-container-lowest/90 text-cta-ink font-label text-label-sm shadow-sm">
+                  Identified you, Brit and the girls
+                </span>
+                <button type="button" onclick="toggleToast(&#39;Face tag editor opened for Lake Michigan photo.&#39;)" class="rounded-full px-3 py-1 bg-gradient-to-r from-mist-aqua to-mint-glow text-cta-ink font-label text-label-sm shadow-sm">
+                  + Identify new person
+                </button>
+              </div>
+            </div>
+
+            <div class="space-y-gutter-md">
+              <span class="inline-flex items-center gap-1 rounded-full px-3 py-1 bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">
+                <span class="material-symbols-outlined text-[14px]" aria-hidden="true">auto_awesome</span>LegacyLens AI · Becoming a parent
+              </span>
+              <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface">
+                Someone new joined the memory, want to say a few words about him?
+              </h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                Attach a personal voice reflection so Connor and Ava hear the story behind the photo in your own voice.
+              </p>
+
+              <!-- Playable Audio Waveform Bar -->
+              <div id="waveform-player" class="rounded-xl p-gutter-md bg-light-surface-container-lowest/75 dark:bg-dark-surface-container-high/80 flex items-center gap-gutter-md">
+                <button type="button" onclick="toggleWaveform()" aria-label="Play voice note" class="w-10 h-10 rounded-full bg-gradient-to-r from-mist-aqua to-mint-glow text-cta-ink flex items-center justify-center shrink-0">
+                  <span id="waveform-icon" class="material-symbols-outlined text-[20px]" aria-hidden="true">play_arrow</span>
+                </button>
+                <div class="flex-1 flex items-end gap-1 h-8">
+                  <span class="wave-bar w-1.5 bg-light-primary rounded-full h-3" style="animation-delay:0.0s"></span>
+                  <span class="wave-bar w-1.5 bg-light-primary rounded-full h-6" style="animation-delay:0.1s"></span>
+                  <span class="wave-bar w-1.5 bg-light-primary rounded-full h-4" style="animation-delay:0.2s"></span>
+                  <span class="wave-bar w-1.5 bg-light-primary rounded-full h-7" style="animation-delay:0.3s"></span>
+                  <span class="wave-bar w-1.5 bg-light-primary rounded-full h-5" style="animation-delay:0.4s"></span>
+                  <span class="wave-bar w-1.5 bg-light-primary rounded-full h-8" style="animation-delay:0.15s"></span>
+                  <span class="wave-bar w-1.5 bg-light-primary rounded-full h-4" style="animation-delay:0.25s"></span>
+                  <span class="wave-bar w-1.5 bg-light-primary rounded-full h-6" style="animation-delay:0.35s"></span>
+                  <span class="wave-bar w-1.5 bg-light-primary rounded-full h-3" style="animation-delay:0.45s"></span>
+                  <span class="wave-bar w-1.5 bg-light-primary rounded-full h-5" style="animation-delay:0.2s"></span>
+                </div>
+                <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">4:10</span>
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <!-- 9. YOUR CIRCLE -->
+        <section id="view-circle" class="view-panel">
+          <div class="flex flex-wrap items-center justify-between gap-gutter-md mb-gutter-lg">
+            <div>
+              <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface dark:text-dark-on-surface">
+                Your <em class="italic">Circle</em>
+              </h1>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant mt-1">
+                Trusted family members and advisors. Membership never grants automatic vault access.
+              </p>
+            </div>
+            <div class="flex items-center gap-gutter-sm">
+              <button type="button" onclick="toggleToast(&#39;Invitation link copied for new family member.&#39;)" class="rounded-full px-gutter-lg py-2.5 glass-card font-label text-label-lg">Invite Member</button>
+              <button type="button" data-go="transfer" class="rounded-full px-gutter-lg py-2.5 bg-gradient-to-r from-mist-aqua to-mint-glow text-cta-ink font-label text-label-lg shadow-sm">Set up a transfer</button>
+            </div>
+          </div>
+
+          <div class="glass-card rounded-2xl overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="border-b border-light-outline-variant/40 dark:border-dark-outline-variant/40">
+                  <th scope="col" class="px-gutter-lg py-gutter-md font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Member</th>
+                  <th scope="col" class="px-gutter-lg py-gutter-md font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Access scope</th>
+                  <th scope="col" class="px-gutter-lg py-gutter-md font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant text-right">Release condition</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-light-outline-variant/30 dark:divide-dark-outline-variant/30">
+                <tr>
+                  <td class="px-gutter-lg py-gutter-md">
+                    <div class="flex items-center gap-gutter-md">
+                      <span class="w-10 h-10 rounded-full bg-light-tertiary-container text-light-on-tertiary-container font-label text-label-lg flex items-center justify-center shrink-0">B</span>
+                      <div>
+                        <p class="font-title text-body-md font-semibold">Brittney</p>
+                        <p class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Spouse</p>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="px-gutter-lg py-gutter-md font-body text-body-md">Full access</td>
+                  <td class="px-gutter-lg py-gutter-md text-right"><span class="inline-flex rounded-full px-3 py-1 bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">Trustee</span></td>
+                </tr>
+                <tr>
+                  <td class="px-gutter-lg py-gutter-md">
+                    <div class="flex items-center gap-gutter-md">
+                      <span class="w-10 h-10 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-lg flex items-center justify-center shrink-0">C</span>
+                      <div>
+                        <p class="font-title text-body-md font-semibold">Connor</p>
+                        <p class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Son</p>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="px-gutter-lg py-gutter-md font-body text-body-md">Stories and wishes</td>
+                  <td class="px-gutter-lg py-gutter-md text-right"><span class="inline-flex rounded-full px-3 py-1 bg-light-surface-container-lowest/80 dark:bg-dark-surface-container-high font-label text-label-sm">From age 18</span></td>
+                </tr>
+                <tr>
+                  <td class="px-gutter-lg py-gutter-md">
+                    <div class="flex items-center gap-gutter-md">
+                      <span class="w-10 h-10 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-lg flex items-center justify-center shrink-0">A</span>
+                      <div>
+                        <p class="font-title text-body-md font-semibold">Ava</p>
+                        <p class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Daughter</p>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="px-gutter-lg py-gutter-md font-body text-body-md">Stories and wishes</td>
+                  <td class="px-gutter-lg py-gutter-md text-right"><span class="inline-flex rounded-full px-3 py-1 bg-light-surface-container-lowest/80 dark:bg-dark-surface-container-high font-label text-label-sm">From age 18</span></td>
+                </tr>
+                <tr>
+                  <td class="px-gutter-lg py-gutter-md">
+                    <div class="flex items-center gap-gutter-md">
+                      <span class="w-10 h-10 rounded-full bg-light-surface-container-high text-light-on-surface font-label text-label-lg flex items-center justify-center shrink-0">M</span>
+                      <div>
+                        <p class="font-title text-body-md font-semibold">Mark Ellis</p>
+                        <p class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Lawyer</p>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="px-gutter-lg py-gutter-md font-body text-body-md">Documents only</td>
+                  <td class="px-gutter-lg py-gutter-md text-right"><span class="inline-flex rounded-full px-3 py-1 bg-light-surface-container-lowest/80 dark:bg-dark-surface-container-high font-label text-label-sm">After passing</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- 10. TRANSFER PLANS BUILDER -->
+        <section id="view-transfer" class="view-panel">
+          <div class="mb-gutter-lg">
+            <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface dark:text-dark-on-surface">
+              Transfer <em class="italic">plans</em>
+            </h1>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant mt-1">
+              Choose who, what, and when. Your live summary updates below.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg mb-gutter-lg">
+            <div class="space-y-gutter-sm">
+              <h2 data-design-text-token="title-md" class="font-title text-title-md">1 · Who</h2>
+              <button type="button" onclick="selectWho(&#39;Connor&#39;, this)" class="who-opt w-full text-left rounded-xl p-gutter-md glass-card ring-2 ring-sky-aqua font-body text-body-md flex items-center justify-between">
+                <span>Connor</span><span class="rounded-full px-2.5 py-0.5 bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">Son</span>
+              </button>
+              <button type="button" onclick="selectWho(&#39;Ava&#39;, this)" class="who-opt w-full text-left rounded-xl p-gutter-md glass-card font-body text-body-md flex items-center justify-between">
+                <span>Ava</span><span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Daughter</span>
+              </button>
+              <button type="button" onclick="selectWho(&#39;Brittney&#39;, this)" class="who-opt w-full text-left rounded-xl p-gutter-md glass-card font-body text-body-md flex items-center justify-between">
+                <span>Brittney</span><span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Spouse</span>
+              </button>
+            </div>
+
+            <div class="space-y-gutter-sm">
+              <h2 data-design-text-token="title-md" class="font-title text-title-md">2 · What</h2>
+              <button type="button" onclick="toggleWhat(&#39;Family stories&#39;, this)" class="what-opt w-full text-left rounded-xl p-gutter-md glass-card ring-2 ring-sky-aqua font-body text-body-md flex items-center justify-between">
+                <span>Family stories · 9</span><span class="material-symbols-outlined text-[18px] text-light-secondary" aria-hidden="true">check_circle</span>
+              </button>
+              <button type="button" onclick="toggleWhat(&#39;2 wishes&#39;, this)" class="what-opt w-full text-left rounded-xl p-gutter-md glass-card ring-2 ring-sky-aqua font-body text-body-md flex items-center justify-between">
+                <span>Wishes for him · 2</span><span class="material-symbols-outlined text-[18px] text-light-secondary" aria-hidden="true">check_circle</span>
+              </button>
+              <button type="button" onclick="toggleWhat(&#39;Documents&#39;, this)" class="what-opt w-full text-left rounded-xl p-gutter-md glass-card font-body text-body-md flex items-center justify-between">
+                <span>Documents</span><span class="material-symbols-outlined text-[18px] text-light-outline" aria-hidden="true">radio_button_unchecked</span>
+              </button>
+            </div>
+
+            <div class="space-y-gutter-sm">
+              <h2 data-design-text-token="title-md" class="font-title text-title-md">3 · When</h2>
+              <button type="button" onclick="selectWhen(&#39;right away&#39;, this)" class="when-opt w-full text-left rounded-xl p-gutter-md glass-card font-body text-body-md">Right away</button>
+              <button type="button" onclick="selectWhen(&#39;on his 18th birthday, June 2031&#39;, this)" class="when-opt w-full text-left rounded-xl p-gutter-md glass-card ring-2 ring-sky-aqua font-body text-body-md">His 18th birthday</button>
+              <button type="button" onclick="selectWhen(&#39;after passing (2 trustees confirm)&#39;, this)" class="when-opt w-full text-left rounded-xl p-gutter-md glass-card font-body text-body-md">After I pass away — 2 trustees confirm</button>
+            </div>
+          </div>
+
+          <article class="glass-card rounded-2xl p-gutter-xl flex flex-col md:flex-row md:items-center justify-between gap-gutter-lg">
+            <div>
+              <span class="font-label text-label-sm text-light-primary dark:text-dark-primary">Live Review</span>
+              <p id="transfer-summary" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface dark:text-dark-on-surface mt-1">
+                Connor receives Family stories and 2 wishes on his 18th birthday, June 2031. Brittney can approve changes.
+              </p>
+            </div>
+            <button type="button" data-go="recipient" class="rounded-full px-gutter-xl py-3 bg-gradient-to-r from-mist-aqua to-mint-glow text-cta-ink shadow-sm shrink-0 hover:-translate-y-0.5 transition-transform">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Save plan and preview recipient view</span>
+            </button>
+          </article>
+        </section>
+
+        <!-- 11. SETTINGS & TRUST -->
+        <section id="view-settings" class="view-panel">
+          <div class="flex flex-wrap items-center justify-between gap-gutter-md mb-gutter-lg">
+            <div class="flex items-center gap-gutter-md">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAZbHrVQqOAfLuqTRlk7i22Uujjb0Z57KFVB9Vr4kLiBsQefdE8XeWoWEX3x5Jg_wDkC2-ApxIATswoR6S_FfqB0vJq932rjstyv4oW6EpadjFCn9kJk-jXYakKDZBV_4wGbgXZgCbKLunO7cv_DigF-BLiwf9ItfCDgzICcOqQ2LreLBJtr1e1dj4dXlCVpP4Uq0tsijDc-1WAOu3IX7YrztRS9GmFdi01tQ-BQBU_pGva3MBRGQ" alt="Glenn Parker" class="w-14 h-14 rounded-full object-cover border-2 border-light-surface-container-lowest" data-stitch-original-src="b3614d3b4191b6fc===../../images/avatar_glenn.jpg">
+              <div>
+                <div class="flex items-center gap-gutter-sm">
+                  <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface">Glenn Parker</h1>
+                  <span class="rounded-full px-3 py-0.5 bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">Pro</span>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">glenn@parkerfamily.org</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+            <article class="glass-card rounded-2xl p-gutter-xl space-y-gutter-md">
+              <h2 data-design-text-token="title-lg" class="font-headline text-title-lg">Security</h2>
+              <div class="flex items-center justify-between">
+                <span class="font-body text-body-md">Passkey or Face ID</span>
+                <button type="button" role="switch" aria-checked="true" onclick="toggleSwitch(this)" class="w-12 h-7 rounded-full bg-gradient-to-r from-mist-aqua to-mint-glow p-1 flex items-center justify-end">
+                  <span class="w-5 h-5 rounded-full bg-light-surface-container-lowest shadow-sm"></span>
+                </button>
+              </div>
+              <div class="flex items-center justify-between">
+                <span class="font-body text-body-md">AI can read my content</span>
+                <button type="button" role="switch" aria-checked="true" onclick="toggleSwitch(this)" class="w-12 h-7 rounded-full bg-gradient-to-r from-mist-aqua to-mint-glow p-1 flex items-center justify-end">
+                  <span class="w-5 h-5 rounded-full bg-light-surface-container-lowest shadow-sm"></span>
+                </button>
+              </div>
+              <div class="flex items-center justify-between pt-2 border-t border-light-outline-variant/40">
+                <span class="font-body text-body-md">Recovery Key</span>
+                <button type="button" data-go="setup" class="rounded-full px-4 py-1.5 glass-card font-label text-label-sm">View Recovery Key</button>
+              </div>
+            </article>
+
+            <article class="glass-card rounded-2xl p-gutter-xl space-y-gutter-sm">
+              <h2 data-design-text-token="title-lg" class="font-headline text-title-lg">Activity Log</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">Today, 9:12 AM · Sign-in · Chrome, macOS</p>
+              <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">Yesterday · 3 photos encrypted &amp; added</p>
+              <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">Dec 8 · Trustee list verified by Brittney</p>
+            </article>
+
+            <article class="glass-card rounded-2xl p-gutter-xl space-y-gutter-md">
+              <h2 data-design-text-token="title-lg" class="font-headline text-title-lg">Plan &amp; Billing</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                Pro Plan ($9/mo) · 100 GB storage · Renews Jan 13, 2027. Your data and transfer plans stay safe for 12 months after a billing lapse.
+              </p>
+              <button type="button" data-go="pricing" class="rounded-full px-gutter-lg py-2 glass-card font-label text-label-lg">Manage plan</button>
+            </article>
+
+            <article class="glass-card rounded-2xl p-gutter-xl space-y-gutter-md">
+              <h2 data-design-text-token="title-lg" class="font-headline text-title-lg">Your Data</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                Download a complete encrypted archive or permanently delete your account.
+              </p>
+              <div class="flex flex-wrap gap-gutter-sm">
+                <button type="button" onclick="toggleToast(&#39;Preparing encrypted vault export...&#39;)" class="rounded-full px-gutter-lg py-2 glass-card font-label text-label-lg">Export all</button>
+                <button type="button" onclick="toggleToast(&#39;Account deletion requires 2-factor confirmation.&#39;)" class="rounded-full px-gutter-lg py-2 bg-light-error-container text-light-on-error-container font-label text-label-lg">Delete account</button>
+              </div>
+            </article>
+          </div>
+        </section>
+
+      </main>
+    </div>
+
+    <!-- Mobile Bottom Navigation -->
+    <nav class="md:hidden fixed bottom-0 inset-x-0 z-30 glass-card rounded-none border-x-0 border-b-0 px-gutter-sm py-2 flex items-center justify-around" aria-label="Mobile workspace navigation">
+      <button type="button" data-go="dash" class="mob-nav-item flex flex-col items-center gap-0.5 px-3 py-1 rounded-full font-label text-label-sm">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">home</span><span>Home</span>
+      </button>
+      <button type="button" data-go="library" class="mob-nav-item flex flex-col items-center gap-0.5 px-3 py-1 rounded-full font-label text-label-sm">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">auto_stories</span><span>Legacy</span>
+      </button>
+      <button type="button" onclick="openUploadModal(1)" aria-label="Upload" class="w-11 h-11 rounded-full bg-gradient-to-r from-mist-aqua to-mint-glow text-cta-ink flex items-center justify-center shadow-md -mt-4">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">add</span>
+      </button>
+      <button type="button" data-go="circle" class="mob-nav-item flex flex-col items-center gap-0.5 px-3 py-1 rounded-full font-label text-label-sm">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">group</span><span>Circle</span>
+      </button>
+      <button type="button" data-go="settings" class="mob-nav-item flex flex-col items-center gap-0.5 px-3 py-1 rounded-full font-label text-label-sm">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">person</span><span>Profile</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 3-STEP UPLOAD & LEGACYLENS AI MODAL                                   -->
+  <!-- ===================================================================== -->
+  <dialog id="upload-modal" class="rounded-2xl p-gutter-xl bg-light-surface-container-lowest/95 dark:bg-dark-surface-container/95 backdrop-blur-xl border border-light-surface-container-lowest dark:border-dark-outline-variant/40 shadow-xl max-w-lg w-full text-light-on-surface dark:text-dark-on-surface backdrop:bg-cta-ink/40 backdrop:backdrop-blur-sm">
+    <div class="flex items-center justify-between gap-gutter-md mb-gutter-md">
+      <h2 id="modal-title" data-design-text-token="title-lg" class="font-headline text-title-lg">Add to your vault</h2>
+      <button type="button" onclick="closeUploadModal()" aria-label="Close modal" class="w-9 h-9 rounded-full bg-light-surface-container dark:bg-dark-surface-container-high flex items-center justify-center">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+      </button>
+    </div>
+
+    <!-- Modal Step 1 -->
+    <div id="modal-s1" class="space-y-gutter-md">
+      <div class="flex flex-wrap gap-gutter-xs">
+        <span class="rounded-full px-3 py-1 bg-gradient-to-r from-mist-aqua to-mint-glow text-cta-ink font-label text-label-sm">Photo</span>
+        <span class="rounded-full px-3 py-1 bg-light-surface-container dark:bg-dark-surface-container-high font-label text-label-sm">Video</span>
+        <span class="rounded-full px-3 py-1 bg-light-surface-container dark:bg-dark-surface-container-high font-label text-label-sm">Voice Note</span>
+        <span class="rounded-full px-3 py-1 bg-light-surface-container dark:bg-dark-surface-container-high font-label text-label-sm">Document</span>
+        <span class="rounded-full px-3 py-1 bg-light-surface-container dark:bg-dark-surface-container-high font-label text-label-sm">Story</span>
+      </div>
+      <div class="border-2 border-dashed border-sky-aqua rounded-2xl p-gutter-xl text-center bg-light-surface-container-low/50 dark:bg-dark-surface-container-low/40">
+        <span class="material-symbols-outlined text-[32px] text-light-primary dark:text-dark-primary mb-2" aria-hidden="true">cloud_upload</span>
+        <p class="font-body text-body-md">Drop photos, videos, voice notes, or documents here</p>
+        <p class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant mt-1">3 files selected · Lake_Michigan_01.jpg, Statement.pdf, RV_Trip.mp4</p>
+      </div>
+      <div class="flex justify-end">
+        <button type="button" onclick="openUploadModal(2)" class="rounded-full px-gutter-xl py-2.5 bg-gradient-to-r from-mist-aqua to-mint-glow text-cta-ink font-label text-label-lg shadow-sm">
+          Encrypt &amp; upload 3 files
+        </button>
+      </div>
+    </div>
+
+    <!-- Modal Step 2 -->
+    <div id="modal-s2" class="space-y-gutter-md" hidden>
+      <div class="space-y-gutter-sm font-body text-body-md">
+        <p class="flex items-center gap-2"><span class="material-symbols-outlined text-[18px] text-light-secondary" aria-hidden="true">check_circle</span>Encrypted on your device</p>
+        <p class="flex items-center gap-2"><span class="material-symbols-outlined text-[18px] text-light-secondary" aria-hidden="true">check_circle</span>Uploaded to private vault</p>
+        <p class="flex items-center gap-2"><span class="material-symbols-outlined text-[18px] text-light-secondary" aria-hidden="true">check_circle</span>Checked for viruses</p>
+        <p class="flex items-center gap-2 text-light-primary dark:text-dark-primary"><span class="material-symbols-outlined text-[18px]" aria-hidden="true">auto_awesome</span>LegacyLens AI organizing (permitted items only)</p>
+      </div>
+      <div class="w-full h-2 rounded-full bg-light-surface-container overflow-hidden">
+        <div class="h-full rounded-full bg-gradient-to-r from-mist-aqua to-mint-glow" style="width: 85%"></div>
+      </div>
+      <div class="flex justify-end">
+        <button type="button" onclick="openUploadModal(3)" class="rounded-full px-gutter-xl py-2.5 bg-gradient-to-r from-mist-aqua to-mint-glow text-cta-ink font-label text-label-lg shadow-sm">
+          See what AI found
+        </button>
+      </div>
+    </div>
+
+    <!-- Modal Step 3 -->
+    <div id="modal-s3" class="space-y-gutter-md" hidden>
+      <div class="rounded-xl p-gutter-md bg-light-surface-container-low dark:bg-dark-surface-container-high space-y-2">
+        <p class="font-body text-body-md"><strong>Summary:</strong> July 2025 lake day in Michigan with family.</p>
+        <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">People: Brittney, Connor, Ava · Location: Lake Michigan</p>
+        <div class="flex flex-wrap gap-gutter-xs pt-1">
+          <span class="rounded-full px-3 py-1 bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">Family road trips</span>
+          <span class="rounded-full px-3 py-1 bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">Summer 2025</span>
+        </div>
+      </div>
+      <div class="rounded-xl p-gutter-md bg-light-tertiary-container/40 text-light-on-tertiary-container flex items-start gap-gutter-sm">
+        <span class="material-symbols-outlined text-[18px] shrink-0 mt-0.5" aria-hidden="true">warning</span>
+        <p class="font-body text-body-md">1 file shows an account number — kept private unless you share it.</p>
+      </div>
+      <div class="flex justify-end gap-gutter-sm">
+        <button type="button" onclick="closeUploadModal()" class="rounded-full px-gutter-lg py-2.5 bg-light-surface-container dark:bg-dark-surface-container-high font-label text-label-lg">Cancel</button>
+        <button type="button" onclick="closeUploadModal(); toggleToast(&#39;3 items saved to Family road trips.&#39;);" class="rounded-full px-gutter-xl py-2.5 bg-gradient-to-r from-mist-aqua to-mint-glow text-cta-ink font-label text-label-lg shadow-sm">
+          Accept and save
+        </button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Subtle Notification Toast -->
+  <div id="toast" class="fixed bottom-20 md:bottom-6 right-6 z-50 glass-card rounded-full px-gutter-lg py-3 font-label text-label-lg shadow-lg transition-all duration-300 opacity-0 translate-y-2 pointer-events-none"></div>
+
+  <script>
+    const flowOrder = ['site', 'security', 'pricing', 'auth', 'setup', 'dash', 'library', 'collection', 'circle', 'transfer', 'settings', 'recipient'];
+    const flowNames = {
+      site: 'Landing', security: 'Security & Trust', pricing: 'Pricing', auth: 'Authentication',
+      setup: 'Onboarding Setup', dash: 'Home Dashboard', library: 'Library', collection: 'Collection Detail',
+      circle: 'Your Circle', transfer: 'Transfer Plans', settings: 'Settings & Trust', recipient: 'Recipient View'
+    };
+    const appViews = ['dash', 'library', 'collection', 'circle', 'transfer', 'settings'];
+    let currentView = 'site';
+
+    function navigateTo(id) {
+      if (!flowOrder.includes(id)) return;
+      currentView = id;
+      const isApp = appViews.includes(id);
+
+      document.getElementById('public-shell').hidden = isApp;
+      document.getElementById('app-shell').hidden = !isApp;
+
+      document.querySelectorAll('.view-panel').forEach(el => {
+        el.classList.toggle('active', el.id === 'view-' + id);
+      });
+
+      const activeSide = id === 'collection' ? 'library' : id;
+      document.querySelectorAll('.side-nav-item').forEach(btn => {
+        const match = btn.dataset.go === activeSide;
+        btn.className = match
+          ? 'side-nav-item flex items-center gap-gutter-md px-gutter-md py-3 rounded-xl font-label text-label-lg text-left transition-all bg-gradient-to-r from-mist-aqua to-mint-glow text-cta-ink shadow-sm'
+          : 'side-nav-item flex items-center gap-gutter-md px-gutter-md py-3 rounded-xl font-label text-label-lg text-left transition-all text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-lowest/50 dark:hover:bg-dark-surface-container-high/50';
+      });
+
+      const idx = flowOrder.indexOf(id);
+      document.getElementById('flow-indicator').textContent = `Step ${idx + 1}/${flowOrder.length} · ${flowNames[id]}`;
+      document.getElementById('quick-jump').value = id;
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    document.addEventListener('click', e => {
+      const target = e.target.closest('[data-go]');
+      if (target) navigateTo(target.dataset.go);
+    });
+
+    document.getElementById('flow-prev').addEventListener('click', () => {
+      const idx = flowOrder.indexOf(currentView);
+      if (idx > 0) navigateTo(flowOrder[idx - 1]);
+    });
+    document.getElementById('flow-next').addEventListener('click', () => {
+      const idx = flowOrder.indexOf(currentView);
+      if (idx < flowOrder.length - 1) navigateTo(flowOrder[idx + 1]);
+    });
+    document.getElementById('quick-jump').addEventListener('change', e => navigateTo(e.target.value));
+
+    // Dark Mode Toggle
+    document.getElementById('theme-toggle').addEventListener('click', () => {
+      const isDark = document.documentElement.classList.toggle('dark');
+      document.getElementById('theme-icon').textContent = isDark ? 'light_mode' : 'dark_mode';
+    });
+
+    // Auth Tabs
+    const tabLogin = document.getElementById('auth-tab-login');
+    const tabSignup = document.getElementById('auth-tab-signup');
+    const nameWrap = document.getElementById('auth-name-wrap');
+    const submitLabel = document.getElementById('auth-submit-label');
+    tabLogin.addEventListener('click', () => {
+      nameWrap.hidden = true;
+      submitLabel.textContent = 'Log in to vault';
+      tabLogin.className = 'rounded-full py-2 font-label text-label-lg bg-gradient-to-r from-mist-aqua to-mint-glow text-cta-ink shadow-sm transition-all';
+      tabSignup.className = 'rounded-full py-2 font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant transition-all';
+    });
+    tabSignup.addEventListener('click', () => {
+      nameWrap.hidden = false;
+      submitLabel.textContent = 'Create account';
+      tabSignup.className = 'rounded-full py-2 font-label text-label-lg bg-gradient-to-r from-mist-aqua to-mint-glow text-cta-ink shadow-sm transition-all';
+      tabLogin.className = 'rounded-full py-2 font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant transition-all';
+    });
+
+    // Setup Wizard
+    function setSetupStep(step) {
+      [1, 2, 3].forEach(n => { document.getElementById('setup-s' + n).hidden = n !== step; });
+      document.getElementById('setup-step-badge').textContent = `Step ${step} of 3`;
+    }
+
+    // Switch Toggle
+    function toggleSwitch(btn) {
+      const checked = btn.getAttribute('aria-checked') === 'true';
+      btn.setAttribute('aria-checked', String(!checked));
+      btn.classList.toggle('justify-end', !checked);
+      btn.classList.toggle('justify-start', checked);
+      btn.classList.toggle('bg-gradient-to-r', !checked);
+      btn.classList.toggle('bg-light-outline-variant', checked);
+    }
+
+    // Library Filter
+    function filterLibrary(cat, btn) {
+      document.querySelectorAll('.lib-filter').forEach(b => {
+        b.className = 'lib-filter rounded-full px-4 py-1.5 glass-card font-label text-label-sm';
+      });
+      btn.className = 'lib-filter rounded-full px-4 py-1.5 bg-gradient-to-r from-mist-aqua to-mint-glow text-cta-ink font-label text-label-sm';
+      document.querySelectorAll('.lib-card').forEach(card => {
+        const cats = card.dataset.cat || '';
+        card.hidden = cat !== 'all' && !cats.includes(cat);
+      });
+    }
+
+    // Transfer Plan Builder
+    const plan = { who: 'Connor', what: ['Family stories', '2 wishes'], when: 'on his 18th birthday, June 2031' };
+    function updatePlanText() {
+      const whatText = plan.what.length ? plan.what.join(' and ') : 'selected memories';
+      document.getElementById('transfer-summary').textContent = `${plan.who} receives ${whatText} ${plan.when}. Brittney can approve changes.`;
+    }
+    function selectWho(name, btn) {
+      plan.who = name;
+      document.querySelectorAll('.who-opt').forEach(b => b.classList.remove('ring-2', 'ring-sky-aqua'));
+      btn.classList.add('ring-2', 'ring-sky-aqua');
+      updatePlanText();
+    }
+    function toggleWhat(item, btn) {
+      const idx = plan.what.indexOf(item);
+      if (idx > -1) plan.what.splice(idx, 1); else plan.what.push(item);
+      btn.classList.toggle('ring-2');
+      btn.classList.toggle('ring-sky-aqua');
+      updatePlanText();
+    }
+    function selectWhen(cond, btn) {
+      plan.when = cond;
+      document.querySelectorAll('.when-opt').forEach(b => b.classList.remove('ring-2', 'ring-sky-aqua'));
+      btn.classList.add('ring-2', 'ring-sky-aqua');
+      updatePlanText();
+    }
+
+    // Waveform & Recipient Video Play Toggles
+    function toggleWaveform() {
+      const player = document.getElementById('waveform-player');
+      const icon = document.getElementById('waveform-icon');
+      const playing = player.classList.toggle('wave-playing');
+      icon.textContent = playing ? 'pause' : 'play_arrow';
+    }
+    function toggleRecipientPlay() {
+      const icon = document.getElementById('recipient-play-icon');
+      icon.textContent = icon.textContent === 'play_arrow' ? 'pause' : 'play_arrow';
+      toggleToast(icon.textContent === 'pause' ? 'Playing video message from Glenn (1:10)' : 'Paused video message');
+    }
+
+    // Upload Modal
+    const modal = document.getElementById('upload-modal');
+    function openUploadModal(step) {
+      const titles = { 1: 'Add to your vault', 2: 'Securing your files', 3: 'LegacyLens AI found' };
+      document.getElementById('modal-title').textContent = titles[step] || 'Add to your vault';
+      [1, 2, 3].forEach(n => { document.getElementById('modal-s' + n).hidden = n !== step; });
+      if (!modal.open) modal.showModal();
+    }
+    function closeUploadModal() {
+      if (modal.open) modal.close();
+    }
+    modal.addEventListener('click', e => {
+      if (e.target === modal) closeUploadModal();
+    });
+
+    // Toast
+    let toastTimer;
+    function toggleToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.remove('opacity-0', 'translate-y-2', 'pointer-events-none');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        el.classList.add('opacity-0', 'translate-y-2', 'pointer-events-none');
+      }, 2800);
+    }
+
+    navigateTo('site');
+  </script>
+
+
+</body></html>

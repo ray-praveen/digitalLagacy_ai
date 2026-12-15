@@ -1,0 +1,6 @@
+{
+  "name": "Digital Legacy AI",
+  "description": "Preserve What Matters. Pass It Forward. Store important documents, family memories, and life lessons in one encrypted vault organized by LegacyLens AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
