@@ -1,26 +1,32 @@
 
-# Environment files - keep private
+# Environment secrets
 .env
 .env.*
-.env.local
-.env.development
-.env.production
 .env.example
 
 # Dependencies
 node_modules/
 
-# Build files
+# Build output
 dist/
 build/
-
-# Vercel configuration
 .vercel/
 
-# System files
+# Logs
+*.log
+npm-debug.log*
+
+# Operating system
 .DS_Store
 Thumbs.db
 
-# Debug logs
-npm-debug.log*
-yarn-debug.log*
+# Generated AI Studio artifacts
+.aistudio/artifacts/
+
+# Local development files
+.vscode/
+.idea/
+
+# Local database files (only if not required by the app)
+*.sqlite
+*.sqlite3
